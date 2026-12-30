@@ -1,0 +1,2190 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class 10 Physics Question Bank | Hrishikesh M (PGT Physics)</title>
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          boxShadow: {
+            soft: '0 8px 30px rgba(0, 0, 0, 0.06)',
+            glow: '0 0 25px rgba(59, 130, 246, 0.25)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom scrollbar and subtle micro-interactions */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.45); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, 0.7); }
+
+    .solution-panel {
+      transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .math-eq {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.92em;
+      padding: 0.1rem 0.35rem;
+      border-radius: 0.375rem;
+    }
+    /* Hide scrollbar for horizontal tab bar on mobile */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300 selection:bg-indigo-500 selection:text-white">
+
+  <!-- ==================== STICKY TOP NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 backdrop-blur-xl bg-white/85 dark:bg-slate-900/85 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-500 flex items-center justify-center text-white shadow-md shrink-0">
+          <!-- Atom / Physics SVG Icon -->
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+            <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(30 12 12)"/>
+            <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(90 12 12)"/>
+            <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(150 12 12)"/>
+          </svg>
+        </div>
+        <div class="truncate">
+          <h1 class="text-sm sm:text-base font-extrabold tracking-tight text-slate-900 dark:text-white truncate">
+            NCERT Class X Physics
+          </h1>
+          <p class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 truncate">
+            Competency &amp; HOTS Question Bank • Curated by <span class="text-indigo-600 dark:text-indigo-400 font-semibold">Hrishikesh M (PGT Physics)</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Controls: Stats Pill + Theme Toggle -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <span class="hidden md:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800/70">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          100 Questions • 4 Chapters
+        </span>
+
+        <!-- Light / Dark Theme Toggle Switch -->
+        <button id="themeToggle" type="button" aria-label="Toggle Light or Dark Theme"
+          class="group relative inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 transition-all cursor-pointer">
+          <span id="themeIconSun" class="text-amber-500 transition-transform duration-300">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/>
+            </svg>
+          </span>
+          <span id="themeTrack" class="w-8 h-4 rounded-full bg-slate-300 dark:bg-indigo-600 relative transition-colors">
+            <span id="themeKnob" class="absolute top-0.5 left-0.5 w-3 h-3 rounded-full bg-white shadow transform transition-transform duration-300 dark:translate-x-4"></span>
+          </span>
+          <span id="themeIconMoon" class="text-indigo-500 dark:text-indigo-300 transition-transform duration-300">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO BANNER ==================== -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white">
+    <div class="absolute inset-0 opacity-20 pointer-events-none"
+      style="background-image: radial-gradient(circle at 20% 30%, #6366f1 0%, transparent 45%), radial-gradient(circle at 80% 70%, #06b6d4 0%, transparent 45%);">
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold tracking-wide text-cyan-300 mb-3">
+            <span>CBSE / NCERT 2026–27 PRE-BOARD STANDARD</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight">
+            Interactive Chapter-Wise <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-blue-300 to-indigo-300">Physics Question Bank</span>
+          </h2>
+          <p class="mt-2.5 text-sm sm:text-base text-slate-300 leading-relaxed">
+            Master all four NCERT Class 10 Physics chapters with 100 board-standard questions—featuring MCQs, Assertion–Reason, Case-Based studies, Diagrams, Graphs, Numericals, and hidden step-by-step solutions.
+          </p>
+        </div>
+
+        <!-- Blueprint Metrics Card -->
+        <div class="grid grid-cols-3 gap-2.5 sm:gap-3 shrink-0">
+          <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-3 sm:p-4 text-center">
+            <div class="text-xl sm:text-2xl font-extrabold text-emerald-300">12%</div>
+            <div class="text-[11px] sm:text-xs font-medium text-slate-300 mt-0.5">Easy (3/Ch)</div>
+          </div>
+          <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-3 sm:p-4 text-center">
+            <div class="text-xl sm:text-2xl font-extrabold text-amber-300">40%</div>
+            <div class="text-[11px] sm:text-xs font-medium text-slate-300 mt-0.5">Moderate (10/Ch)</div>
+          </div>
+          <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-3 sm:p-4 text-center">
+            <div class="text-xl sm:text-2xl font-extrabold text-rose-300">48%</div>
+            <div class="text-[11px] sm:text-xs font-medium text-slate-300 mt-0.5">HOTS (12/Ch)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER TABS NAVIGATION ==================== -->
+  <nav class="sticky top-16 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="chapterTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-3" role="tablist">
+        <!-- Tabs rendered dynamically via JS -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== MAIN WORKSPACE ==================== -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- Active Chapter Overview & Filter Toolbar -->
+    <div id="chapterHeaderCard" class="rounded-2xl p-5 sm:p-6 mb-6 border transition-all shadow-soft bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800">
+      <!-- Populated dynamically -->
+    </div>
+
+    <!-- Search & Filters Bar -->
+    <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 mb-6 shadow-soft space-y-4">
+      <div class="flex flex-col md:flex-row gap-3 md:items-center justify-between">
+        <!-- Search Input -->
+        <div class="relative flex-1 max-w-md">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+          </svg>
+          <input id="searchInput" type="text" placeholder="Search topic, formula, or keyword..."
+            class="w-full pl-10 pr-4 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-slate-800 dark:text-slate-100 placeholder-slate-400 transition" />
+        </div>
+
+        <!-- Bulk Actions & Counter -->
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="resultCount" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+            Showing 25 of 25
+          </span>
+          <button id="toggleAllSolutionsBtn" type="button"
+            class="text-xs font-semibold px-3.5 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/70 dark:hover:bg-indigo-900/70 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 transition cursor-pointer">
+            Reveal All Solutions
+          </button>
+          <button id="resetFiltersBtn" type="button"
+            class="text-xs font-semibold px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition cursor-pointer">
+            Reset
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Pills Row -->
+      <div class="flex flex-col lg:flex-row lg:items-center gap-3 pt-2 border-t border-slate-100 dark:border-slate-800/80">
+        <!-- Difficulty Filter -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-1">Level:</span>
+          <div id="difficultyFilters" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div class="hidden lg:block w-px h-5 bg-slate-200 dark:bg-slate-700 mx-1"></div>
+        <!-- Type Filter -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-1">Type:</span>
+          <div id="typeFilters" class="flex flex-wrap gap-1.5"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Questions Container -->
+    <div id="questionsContainer" class="space-y-5">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden text-center py-16 px-4 rounded-2xl bg-white dark:bg-slate-900 border border-dashed border-slate-300 dark:border-slate-700">
+      <div class="w-14 h-14 mx-auto rounded-2xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-400 mb-3">
+        <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+        </svg>
+      </div>
+      <h3 class="text-base font-bold text-slate-800 dark:text-slate-100">No matching questions found</h3>
+      <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Try adjusting your search keywords or resetting the level/type filters.</p>
+    </div>
+
+  </main>
+
+  <!-- ==================== FOOTER WITH CREDITS ==================== -->
+  <footer class="mt-14 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="text-sm font-bold text-slate-900 dark:text-white">
+          Class 10 NCERT Physics Interactive Question Bank
+        </p>
+        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+          100% Aligned with NCERT Syllabus &amp; CBSE Competency / Pre-Board Standards
+        </p>
+      </div>
+      <div class="flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-indigo-50 to-cyan-50 dark:from-indigo-950/60 dark:to-cyan-950/60 border border-indigo-200/70 dark:border-indigo-800/60">
+        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white font-extrabold text-sm flex items-center justify-center shadow-sm">
+          HM
+        </div>
+        <div>
+          <p class="text-[11px] uppercase tracking-wider font-semibold text-indigo-600 dark:text-indigo-400">Created &amp; Curated By</p>
+          <p class="text-sm font-extrabold text-slate-900 dark:text-white">Hrishikesh M <span class="font-medium text-slate-600 dark:text-slate-300">(PGT Physics)</span></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollTopBtn" type="button" aria-label="Scroll to top"
+    class="fixed bottom-5 right-5 z-40 hidden w-11 h-11 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white shadow-lg flex items-center justify-center transition transform hover:scale-105 cursor-pointer">
+    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    /*************************************************************************
+     * 1. INLINE SVG DIAGRAM LIBRARY (Theme-Adaptive Scientific Figures)
+     *************************************************************************/
+    const SVG_DIAGRAMS = {
+      /* --- CHAPTER 9: LIGHT --- */
+      light_three_media: `
+        <svg viewBox="0 0 420 200" class="w-full max-w-md mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <rect x="20" y="15" width="380" height="55" fill="#e0f2fe" fill-opacity="0.35" stroke="currentColor" stroke-width="1"/>
+          <rect x="20" y="70" width="380" height="60" fill="#fef3c7" fill-opacity="0.35" stroke="currentColor" stroke-width="1"/>
+          <rect x="20" y="130" width="380" height="55" fill="#dcfce7" fill-opacity="0.35" stroke="currentColor" stroke-width="1"/>
+          <text x="330" y="45" font-size="12" font-weight="700" fill="currentColor">Medium A</text>
+          <text x="330" y="103" font-size="12" font-weight="700" fill="currentColor">Medium B</text>
+          <text x="330" y="162" font-size="12" font-weight="700" fill="currentColor">Medium C</text>
+          <!-- Normals -->
+          <line x1="150" y1="20" x2="150" y2="120" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.2"/>
+          <line x1="180" y1="80" x2="180" y2="180" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.2"/>
+          <!-- Rays -->
+          <line x1="95" y1="20" x2="150" y2="70" stroke="#ef4444" stroke-width="2.2"/>
+          <line x1="150" y1="70" x2="180" y2="130" stroke="#ef4444" stroke-width="2.2"/>
+          <line x1="180" y1="130" x2="250" y2="180" stroke="#ef4444" stroke-width="2.2"/>
+          <!-- Angles -->
+          <text x="128" y="46" font-size="11" font-weight="600" fill="#ef4444">45°</text>
+          <text x="155" y="105" font-size="11" font-weight="600" fill="#ef4444">28°</text>
+          <text x="195" y="165" font-size="11" font-weight="600" fill="#ef4444">52°</text>
+        </svg>`,
+
+      light_glass_slab: `
+        <svg viewBox="0 0 420 200" class="w-full max-w-md mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <rect x="80" y="55" width="260" height="90" rx="2" fill="#38bdf8" fill-opacity="0.18" stroke="#0284c7" stroke-width="2"/>
+          <text x="275" y="75" font-size="11" font-weight="700" fill="#0284c7">Glass Slab (n = 1.5)</text>
+          <text x="295" y="42" font-size="11" fill="currentColor">Air</text>
+          <text x="295" y="165" font-size="11" fill="currentColor">Air</text>
+          <!-- Normals -->
+          <line x1="160" y1="20" x2="160" y2="105" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.2"/>
+          <line x1="195" y1="100" x2="195" y2="185" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.2"/>
+          <!-- Incident, Refracted, Emergent -->
+          <line x1="105" y1="12" x2="160" y2="55" stroke="#f59e0b" stroke-width="2.4"/>
+          <line x1="160" y1="55" x2="195" y2="145" stroke="#f59e0b" stroke-width="2.4"/>
+          <line x1="195" y1="145" x2="250" y2="188" stroke="#f59e0b" stroke-width="2.4"/>
+          <!-- Original Path Dashed -->
+          <line x1="160" y1="55" x2="285" y2="153" stroke="#ef4444" stroke-dasharray="5 4" stroke-width="1.5"/>
+          <!-- Lateral Shift -->
+          <line x1="195" y1="145" x2="225" y2="106" stroke="#10b981" stroke-width="1.8"/>
+          <text x="214" y="132" font-size="11" font-weight="700" fill="#10b981">d</text>
+          <text x="142" y="38" font-size="11" font-weight="600" fill="currentColor">i</text>
+          <text x="165" y="88" font-size="11" font-weight="600" fill="currentColor">r</text>
+          <text x="202" y="172" font-size="11" font-weight="600" fill="currentColor">e</text>
+        </svg>`,
+
+      light_concave_ray: `
+        <svg viewBox="0 0 420 170" class="w-full max-w-md mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- Principal Axis -->
+          <line x1="20" y1="105" x2="390" y2="105" stroke="currentColor" stroke-width="1.4"/>
+          <!-- Concave Mirror Arc -->
+          <path d="M 335 25 Q 365 105 335 160" fill="none" stroke="#0284c7" stroke-width="3.5"/>
+          <path d="M 342 30 L 350 25 M 348 55 L 356 50 M 352 80 L 360 75 M 352 105 L 360 100 M 350 130 L 358 125 M 344 152 L 352 147" stroke="#94a3b8" stroke-width="1.3"/>
+          <!-- Points C, F, P -->
+          <circle cx="150" cy="105" r="3" fill="currentColor"/><text x="146" y="122" font-size="12" font-weight="700" fill="currentColor">C</text>
+          <circle cx="250" cy="105" r="3" fill="currentColor"/><text x="246" y="122" font-size="12" font-weight="700" fill="currentColor">F</text>
+          <circle cx="350" cy="105" r="3" fill="currentColor"/><text x="358" y="120" font-size="12" font-weight="700" fill="currentColor">P</text>
+          <!-- Object AB between C and F -->
+          <line x1="205" y1="105" x2="205" y2="55" stroke="#ef4444" stroke-width="2.6"/>
+          <polygon points="205,50 200,60 210,60" fill="#ef4444"/>
+          <text x="198" y="45" font-size="12" font-weight="700" fill="#ef4444">A</text>
+          <text x="199" y="122" font-size="12" font-weight="700" fill="#ef4444">B</text>
+          <!-- Incident Ray Parallel -->
+          <line x1="205" y1="55" x2="345" y2="55" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 3"/>
+          <text x="260" y="47" font-size="11" font-weight="600" fill="#f59e0b">Complete Ray Path?</text>
+        </svg>`,
+
+      /* --- CHAPTER 10: HUMAN EYE --- */
+      eye_myopia: `
+        <svg viewBox="0 0 420 170" class="w-full max-w-md mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- Eyeball -->
+          <circle cx="270" cy="85" r="65" fill="#e0e7ff" fill-opacity="0.22" stroke="currentColor" stroke-width="2"/>
+          <!-- Eye Lens -->
+          <ellipse cx="212" cy="85" rx="9" ry="30" fill="#38bdf8" fill-opacity="0.45" stroke="#0284c7" stroke-width="2"/>
+          <!-- Parallel Rays from Infinity -->
+          <line x1="40" y1="62" x2="212" y2="62" stroke="#f59e0b" stroke-width="2.2"/>
+          <line x1="40" y1="108" x2="212" y2="108" stroke="#f59e0b" stroke-width="2.2"/>
+          <!-- Converging in front of Retina -->
+          <line x1="212" y1="62" x2="295" y2="85" stroke="#f59e0b" stroke-width="2.2"/>
+          <line x1="212" y1="108" x2="295" y2="85" stroke="#f59e0b" stroke-width="2.2"/>
+          <circle cx="295" cy="85" r="3.5" fill="#ef4444"/>
+          <text x="280" y="73" font-size="11" font-weight="700" fill="#ef4444">I</text>
+          <text x="342" y="88" font-size="11" font-weight="700" fill="currentColor">Retina</text>
+          <text x="45" y="52" font-size="11" fill="currentColor">Parallel rays from ∞</text>
+        </svg>`,
+
+      eye_prism_disp: `
+        <svg viewBox="0 0 420 185" class="w-full max-w-md mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- Prism -->
+          <polygon points="195,25 120,155 270,155" fill="#38bdf8" fill-opacity="0.18" stroke="#0284c7" stroke-width="2.2"/>
+          <text x="191" y="18" font-size="12" font-weight="700" fill="currentColor">A</text>
+          <text x="108" y="165" font-size="12" font-weight="700" fill="currentColor">B</text>
+          <text x="275" y="165" font-size="12" font-weight="700" fill="currentColor">C</text>
+          <!-- White Light Incident -->
+          <line x1="30" y1="120" x2="152" y2="100" stroke="currentColor" stroke-width="2.8"/>
+          <text x="28" y="108" font-size="11" font-weight="600" fill="currentColor">White Light</text>
+          <!-- Dispersed Inside -->
+          <line x1="152" y1="100" x2="235" y2="94" stroke="#ef4444" stroke-width="2"/>
+          <line x1="152" y1="100" x2="248" y2="118" stroke="#7c3aed" stroke-width="2"/>
+          <!-- Emerging to Screen -->
+          <line x1="235" y1="94" x2="355" y2="110" stroke="#ef4444" stroke-width="2.2"/>
+          <line x1="248" y1="118" x2="355" y2="158" stroke="#7c3aed" stroke-width="2.2"/>
+          <!-- Screen -->
+          <line x1="358" y1="85" x2="358" y2="170" stroke="currentColor" stroke-width="3"/>
+          <text x="366" y="114" font-size="12" font-weight="800" fill="#ef4444">X</text>
+          <text x="366" y="162" font-size="12" font-weight="800" fill="#7c3aed">Y</text>
+        </svg>`,
+
+      eye_raindrop: `
+        <svg viewBox="0 0 420 185" class="w-full max-w-md mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- Water Droplet -->
+          <circle cx="260" cy="85" r="52" fill="#38bdf8" fill-opacity="0.2" stroke="#0284c7" stroke-width="2.2"/>
+          <text x="230" y="25" font-size="12" font-weight="700" fill="#0284c7">Water Droplet</text>
+          <!-- Sunlight -->
+          <line x1="55" y1="55" x2="215" y2="62" stroke="#f59e0b" stroke-width="2.5"/>
+          <text x="65" y="45" font-size="11" font-weight="600" fill="currentColor">Sunlight</text>
+          <!-- Refracted & Dispersed -->
+          <line x1="215" y1="62" x2="311" y2="80" stroke="#ef4444" stroke-width="1.8"/>
+          <line x1="215" y1="62" x2="310" y2="90" stroke="#7c3aed" stroke-width="1.8"/>
+          <!-- Internal Reflection -->
+          <line x1="311" y1="80" x2="225" y2="122" stroke="#ef4444" stroke-width="1.8"/>
+          <line x1="310" y1="90" x2="232" y2="128" stroke="#7c3aed" stroke-width="1.8"/>
+          <!-- Emergent -->
+          <line x1="225" y1="122" x2="120" y2="168" stroke="#ef4444" stroke-width="2"/>
+          <line x1="232" y1="128" x2="145" y2="175" stroke="#7c3aed" stroke-width="2"/>
+          <!-- Labels A, B, C -->
+          <circle cx="215" cy="62" r="3.2" fill="#10b981"/><text x="200" y="55" font-size="11" font-weight="700" fill="#10b981">P</text>
+          <circle cx="311" cy="85" r="3.2" fill="#10b981"/><text x="319" y="88" font-size="11" font-weight="700" fill="#10b981">Q</text>
+          <circle cx="228" cy="125" r="3.2" fill="#10b981"/><text x="234" y="143" font-size="11" font-weight="700" fill="#10b981">R</text>
+        </svg>`,
+
+      /* --- CHAPTER 11: ELECTRICITY --- */
+      elec_vi_graph: `
+        <svg viewBox="0 0 380 200" class="w-full max-w-sm mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- Axes -->
+          <line x1="55" y1="165" x2="345" y2="165" stroke="currentColor" stroke-width="2"/>
+          <line x1="55" y1="165" x2="55" y2="20" stroke="currentColor" stroke-width="2"/>
+          <!-- Arrows -->
+          <polygon points="348,165 340,161 340,169" fill="currentColor"/>
+          <polygon points="55,17 51,25 59,25" fill="currentColor"/>
+          <!-- Graph Lines -->
+          <line x1="55" y1="165" x2="210" y2="35" stroke="#06b6d4" stroke-width="2.6"/>
+          <line x1="55" y1="165" x2="310" y2="90" stroke="#f43f5e" stroke-width="2.6"/>
+          <!-- Labels -->
+          <text x="218" y="42" font-size="13" font-weight="800" fill="#06b6d4">Line A</text>
+          <text x="315" y="94" font-size="13" font-weight="800" fill="#f43f5e">Line B</text>
+          <text x="175" y="190" font-size="12" font-weight="700" fill="currentColor">Current I (A) →</text>
+          <text x="18" y="110" font-size="12" font-weight="700" fill="currentColor" transform="rotate(-90 18 110)">Potential Diff. V (V) →</text>
+          <text x="42" y="178" font-size="11" fill="currentColor">O</text>
+        </svg>`,
+
+      elec_circuit_mixed: `
+        <svg viewBox="0 0 420 185" class="w-full max-w-md mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- Outer Loop -->
+          <path d="M 45 145 L 45 55 L 95 55" fill="none" stroke="currentColor" stroke-width="2"/>
+          <!-- R1 = 2 Ohm -->
+          <rect x="95" y="43" width="60" height="24" rx="4" fill="#06b6d4" fill-opacity="0.2" stroke="#0891b2" stroke-width="2"/>
+          <text x="112" y="59" font-size="12" font-weight="700" fill="currentColor">2 Ω</text>
+          <line x1="155" y1="55" x2="205" y2="55" stroke="currentColor" stroke-width="2"/>
+          <!-- Parallel Branch -->
+          <path d="M 205 55 L 205 28 L 245 28 M 305 28 L 345 28 L 345 55" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M 205 55 L 205 82 L 245 82 M 305 82 L 345 82 L 345 55" fill="none" stroke="currentColor" stroke-width="2"/>
+          <!-- 5 Ohm & R -->
+          <rect x="245" y="16" width="60" height="24" rx="4" fill="#6366f1" fill-opacity="0.2" stroke="#4f46e5" stroke-width="2"/>
+          <text x="262" y="32" font-size="12" font-weight="700" fill="currentColor">5 Ω</text>
+          <rect x="245" y="70" width="60" height="24" rx="4" fill="#f59e0b" fill-opacity="0.2" stroke="#d97706" stroke-width="2"/>
+          <text x="269" y="86" font-size="12" font-weight="700" fill="currentColor">R</text>
+          <!-- Return path & Battery -->
+          <path d="M 345 55 L 380 55 L 380 145 L 235 145" fill="none" stroke="currentColor" stroke-width="2"/>
+          <line x1="45" y1="145" x2="185" y2="145" stroke="currentColor" stroke-width="2"/>
+          <!-- Battery Symbol -->
+          <line x1="185" y1="128" x2="185" y2="162" stroke="#ef4444" stroke-width="3"/>
+          <line x1="200" y1="137" x2="200" y2="153" stroke="currentColor" stroke-width="3"/>
+          <line x1="215" y1="128" x2="215" y2="162" stroke="#ef4444" stroke-width="3"/>
+          <line x1="230" y1="137" x2="230" y2="153" stroke="currentColor" stroke-width="3"/>
+          <text x="195" y="177" font-size="12" font-weight="700" fill="currentColor">V (DC)</text>
+          <!-- Current labels -->
+          <text x="160" y="45" font-size="11" font-weight="700" fill="#10b981">I = 4 A →</text>
+          <text x="210" y="20" font-size="10" font-weight="700" fill="#4f46e5">2.4 A</text>
+        </svg>`,
+
+      elec_circuit_five: `
+        <svg viewBox="0 0 420 185" class="w-full max-w-md mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- Left parallel pair (10 || 40) -->
+          <path d="M 35 90 L 65 90 M 65 55 L 65 125 M 65 55 L 90 55 M 145 55 L 170 55 M 65 125 L 90 125 M 145 125 L 170 125 M 170 55 L 170 125" fill="none" stroke="currentColor" stroke-width="2"/>
+          <rect x="90" y="43" width="55" height="24" rx="4" fill="#06b6d4" fill-opacity="0.2" stroke="#0891b2" stroke-width="2"/>
+          <text x="102" y="59" font-size="11" font-weight="700" fill="currentColor">10 Ω</text>
+          <rect x="90" y="113" width="55" height="24" rx="4" fill="#06b6d4" fill-opacity="0.2" stroke="#0891b2" stroke-width="2"/>
+          <text x="102" y="129" font-size="11" font-weight="700" fill="currentColor">40 Ω</text>
+          <!-- Bridge to Right trio -->
+          <line x1="170" y1="90" x2="215" y2="90" stroke="currentColor" stroke-width="2"/>
+          <path d="M 215 35 L 215 145 M 215 35 L 245 35 M 305 35 L 335 35 M 215 90 L 245 90 M 305 90 L 335 90 M 215 145 L 245 145 M 305 145 L 335 145 M 335 35 L 335 145 M 335 90 L 375 90" fill="none" stroke="currentColor" stroke-width="2"/>
+          <rect x="245" y="23" width="60" height="24" rx="4" fill="#8b5cf6" fill-opacity="0.2" stroke="#7c3aed" stroke-width="2"/>
+          <text x="260" y="39" font-size="11" font-weight="700" fill="currentColor">30 Ω</text>
+          <rect x="245" y="78" width="60" height="24" rx="4" fill="#8b5cf6" fill-opacity="0.2" stroke="#7c3aed" stroke-width="2"/>
+          <text x="260" y="94" font-size="11" font-weight="700" fill="currentColor">20 Ω</text>
+          <rect x="245" y="133" width="60" height="24" rx="4" fill="#8b5cf6" fill-opacity="0.2" stroke="#7c3aed" stroke-width="2"/>
+          <text x="260" y="149" font-size="11" font-weight="700" fill="currentColor">60 Ω</text>
+          <text x="20" y="83" font-size="12" font-weight="700" fill="#ef4444">A</text>
+          <text x="382" y="83" font-size="12" font-weight="700" fill="#ef4444">B</text>
+          <text x="160" y="175" font-size="11" font-weight="600" fill="currentColor">Supply across AB = 12 V</text>
+        </svg>`,
+
+      /* --- CHAPTER 12: MAGNETIC EFFECTS --- */
+      mag_proton_angles: `
+        <svg viewBox="0 0 460 150" class="w-full max-w-lg mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- FIG A: 90 deg -->
+          <rect x="8" y="10" width="138" height="125" rx="8" fill="none" stroke="#94a3b8" stroke-dasharray="3 3"/>
+          <text x="48" y="128" font-size="11" font-weight="700" fill="currentColor">FIGURE A</text>
+          <line x1="35" y1="30" x2="35" y2="105" stroke="#0ea5e9" stroke-width="2"/>
+          <line x1="75" y1="30" x2="75" y2="105" stroke="#0ea5e9" stroke-width="2"/>
+          <line x1="115" y1="30" x2="115" y2="105" stroke="#0ea5e9" stroke-width="2"/>
+          <text x="90" y="25" font-size="10" font-weight="700" fill="#0ea5e9">B ↓</text>
+          <line x1="20" y1="68" x2="132" y2="68" stroke="#ef4444" stroke-width="2.5"/>
+          <polygon points="135,68 126,63 126,73" fill="#ef4444"/>
+          <text x="20" y="60" font-size="10" font-weight="700" fill="#ef4444">p⁺ →</text>
+
+          <!-- FIG B: Parallel 0 deg -->
+          <rect x="160" y="10" width="138" height="125" rx="8" fill="none" stroke="#94a3b8" stroke-dasharray="3 3"/>
+          <text x="200" y="128" font-size="11" font-weight="700" fill="currentColor">FIGURE B</text>
+          <line x1="175" y1="42" x2="285" y2="42" stroke="#0ea5e9" stroke-width="2"/>
+          <line x1="175" y1="94" x2="285" y2="94" stroke="#0ea5e9" stroke-width="2"/>
+          <text x="255" y="34" font-size="10" font-weight="700" fill="#0ea5e9">B →</text>
+          <line x1="175" y1="68" x2="282" y2="68" stroke="#ef4444" stroke-width="2.5"/>
+          <polygon points="286,68 277,63 277,73" fill="#ef4444"/>
+          <text x="178" y="60" font-size="10" font-weight="700" fill="#ef4444">p⁺ →</text>
+
+          <!-- FIG C: 45 deg -->
+          <rect x="312" y="10" width="138" height="125" rx="8" fill="none" stroke="#94a3b8" stroke-dasharray="3 3"/>
+          <text x="352" y="128" font-size="11" font-weight="700" fill="currentColor">FIGURE C</text>
+          <line x1="335" y1="100" x2="400" y2="35" stroke="#0ea5e9" stroke-width="2"/>
+          <line x1="365" y1="100" x2="430" y2="35" stroke="#0ea5e9" stroke-width="2"/>
+          <text x="412" y="28" font-size="10" font-weight="700" fill="#0ea5e9">B ↗</text>
+          <line x1="325" y1="68" x2="435" y2="68" stroke="#ef4444" stroke-width="2.5"/>
+          <polygon points="438,68 429,63 429,73" fill="#ef4444"/>
+          <text x="325" y="60" font-size="10" font-weight="700" fill="#ef4444">p⁺ →</text>
+        </svg>`,
+
+      mag_solenoid: `
+        <svg viewBox="0 0 420 175" class="w-full max-w-md mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- Solenoid Core -->
+          <rect x="110" y="55" width="200" height="44" rx="6" fill="#94a3b8" fill-opacity="0.22" stroke="#64748b" stroke-width="1.5"/>
+          <!-- Coils -->
+          <path d="M 125 50 C 138 50, 138 104, 125 104 M 155 50 C 168 50, 168 104, 155 104 M 185 50 C 198 50, 198 104, 185 104 M 215 50 C 228 50, 228 104, 215 104 M 245 50 C 258 50, 258 104, 245 104 M 275 50 C 288 50, 288 104, 275 104" fill="none" stroke="#d97706" stroke-width="3"/>
+          <!-- Wires to Battery -->
+          <path d="M 125 104 L 125 145 L 185 145 M 275 104 L 275 145 L 220 145" fill="none" stroke="currentColor" stroke-width="2"/>
+          <!-- Battery (+ on left, - on right) -->
+          <line x1="185" y1="130" x2="185" y2="160" stroke="#ef4444" stroke-width="3"/>
+          <line x1="200" y1="138" x2="200" y2="152" stroke="currentColor" stroke-width="3"/>
+          <line x1="210" y1="130" x2="210" y2="160" stroke="#ef4444" stroke-width="3"/>
+          <line x1="220" y1="138" x2="220" y2="152" stroke="currentColor" stroke-width="3"/>
+          <text x="172" y="135" font-size="12" font-weight="800" fill="#ef4444">+</text>
+          <text x="225" y="135" font-size="12" font-weight="800" fill="currentColor">−</text>
+          <text x="90" y="82" font-size="14" font-weight="800" fill="#10b981">X</text>
+          <text x="320" y="82" font-size="14" font-weight="800" fill="#10b981">Y</text>
+          <text x="165" y="34" font-size="11" font-weight="600" fill="currentColor">Identify Poles X &amp; Y</text>
+        </svg>`,
+
+      mag_straight_wire: `
+        <svg viewBox="0 0 400 175" class="w-full max-w-sm mx-auto h-auto text-slate-800 dark:text-slate-200">
+          <!-- Plane -->
+          <polygon points="90,115 310,115 350,70 130,70" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-width="1.5"/>
+          <!-- Concentric Ellipses -->
+          <ellipse cx="220" cy="92" rx="45" ry="14" fill="none" stroke="#0ea5e9" stroke-width="1.8" stroke-dasharray="4 3"/>
+          <ellipse cx="220" cy="92" rx="85" ry="24" fill="none" stroke="#0ea5e9" stroke-width="1.8" stroke-dasharray="4 3"/>
+          <!-- Vertical Wire -->
+          <line x1="220" y1="15" x2="220" y2="160" stroke="#d97706" stroke-width="3.5"/>
+          <polygon points="220,25 215,36 225,36" fill="#d97706"/>
+          <text x="230" y="38" font-size="12" font-weight="700" fill="#d97706">I (Upward)</text>
+          <!-- Points P and Q -->
+          <circle cx="265" cy="92" r="3.5" fill="#ef4444"/><text x="271" y="96" font-size="11" font-weight="700" fill="#ef4444">P (r₁)</text>
+          <circle cx="305" cy="92" r="3.5" fill="#6366f1"/><text x="311" y="96" font-size="11" font-weight="700" fill="#6366f1">Q (r₂)</text>
+        </svg>`
+    };
+
+    /*************************************************************************
+     * 2. COMPLETE QUESTION BANK DATA (4 CHAPTERS × 25 QUESTIONS = 100 TOTAL)
+     *    Per Chapter: 6 MCQ, 3 A-R, 6 (2M), 6 (3M), 1 Case (4M), 3 (5M)
+     *    Difficulty: 3 Easy (12%), 10 Moderate (40%), 12 HOTS (48%)
+     *************************************************************************/
+    const CHAPTERS = [
+      /* =====================================================================
+         CHAPTER 1 (NCERT CH 9): LIGHT – REFLECTION AND REFRACTION
+         ===================================================================== */
+      {
+        id: 'light',
+        ncertNum: 'Chapter 9',
+        title: 'Light – Reflection & Refraction',
+        shortTitle: 'Light',
+        accent: 'amber',
+        gradient: 'from-amber-500 to-orange-600',
+        badgeBg: 'bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300',
+        description: 'Spherical mirrors, ray diagrams, mirror formula & magnification, Snell’s law, refractive index, glass slab refraction, spherical lenses, and power of lens combinations.',
+        questions: [
+          // --- 6 MCQs ---
+          {
+            num: 1, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Power of Lens Combination', tags: ['Numerical', 'Analytical'],
+            question: 'The ratio of the magnitudes of powers of a converging lens and a diverging lens is <b>3 : 2</b>. When placed in contact, their effective focal length is <b>+20 cm</b>. The power of the converging lens is:',
+            options: ['+10 D', '−10 D', '+15 D', '−15 D'],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) +15 D</b></p>
+              <ol class="list-decimal ml-5 mt-2 space-y-1">
+                <li>Let power of converging lens <span class="math-eq">P₁ = +3x</span> and diverging lens <span class="math-eq">P₂ = −2x</span>.</li>
+                <li>Effective focal length <span class="math-eq">f = +20 cm = +0.20 m</span>.</li>
+                <li>Net power <span class="math-eq">P = 1 / f = 1 / 0.20 = +5 D</span>.</li>
+                <li>Using <span class="math-eq">P = P₁ + P₂</span>: <span class="math-eq">3x − 2x = 5 ⇒ x = 5 D</span>.</li>
+                <li>Therefore, power of converging lens <span class="math-eq">P₁ = 3 × 5 = +15 D</span>.</li>
+              </ol>`
+          },
+          {
+            num: 2, type: 'MCQ', marks: 1, difficulty: 'Moderate', topic: 'Refraction through Media', tags: ['Diagram', 'Analytical'],
+            svg: 'light_three_media',
+            question: 'A ray of light passes obliquely through three parallel transparent media A, B, and C as shown in the figure. Arrange the three media in <b>increasing order of their refractive indices</b>:',
+            options: ['n_A < n_B < n_C', 'n_C < n_A < n_B', 'n_B < n_A < n_C', 'n_C < n_B < n_A'],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) n_C &lt; n_A &lt; n_B</b></p>
+              <ul class="list-disc ml-5 mt-2 space-y-1">
+                <li>By Snell’s Law, for parallel interfaces, <span class="math-eq">n · sin θ = constant</span>.</li>
+                <li>A smaller angle with the normal implies a <b>higher refractive index</b> (optically denser medium).</li>
+                <li>Since <span class="math-eq">28° (B) &lt; 45° (A) &lt; 52° (C)</span>, the refractive indices follow <span class="math-eq">n_C &lt; n_A &lt; n_B</span>.</li>
+              </ul>`
+          },
+          {
+            num: 3, type: 'MCQ', marks: 1, difficulty: 'Easy', topic: 'Spherical Mirrors', tags: ['Conceptual'],
+            question: 'No matter how far you stand from a spherical mirror, your image always appears erect and diminished. The mirror is:',
+            options: ['Concave mirror', 'Plane mirror', 'Convex mirror', 'Either concave or plane mirror'],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) Convex mirror</b></p>
+              <p class="mt-1">A convex mirror always forms a <b>virtual, erect, and diminished</b> image for every real object position between infinity and its pole P. (A plane mirror gives an erect image of the <i>same size</i>, not diminished.)</p>`
+          },
+          {
+            num: 4, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Magnification in Mirrors', tags: ['Analytical', 'Numerical'],
+            question: 'An object is placed at a distance of <b>12 cm</b> in front of a concave mirror. It forms a real image four times larger than the object. The focal length of the mirror is:',
+            options: ['−9.6 cm', '−16 cm', '−48 cm', '−15 cm'],
+            correct: 0,
+            solution: `
+              <p><b>Correct Option: (A) −9.6 cm</b></p>
+              <ol class="list-decimal ml-5 mt-2 space-y-1">
+                <li>Given: <span class="math-eq">u = −12 cm</span>, real image so <span class="math-eq">m = −4</span>.</li>
+                <li><span class="math-eq">m = −v / u ⇒ −4 = −v / (−12) ⇒ v = −48 cm</span>.</li>
+                <li>Using mirror formula: <span class="math-eq">1/f = 1/v + 1/u = 1/(−48) + 1/(−12) = (−1 − 4)/48 = −5/48</span>.</li>
+                <li><span class="math-eq">f = −48 / 5 = −9.6 cm</span>.</li>
+              </ol>`
+          },
+          {
+            num: 5, type: 'MCQ', marks: 1, difficulty: 'Moderate', topic: 'Convex Lens Image Formation', tags: ['Application'],
+            question: 'A student wants to obtain a sharp, magnified, inverted image of a candle flame on a screen using a convex lens of focal length 15 cm. At what distance from the lens should the candle be placed?',
+            options: ['10 cm', '15 cm', '24 cm', '35 cm'],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) 24 cm</b></p>
+              <p class="mt-1">To form a <b>real, inverted, and magnified</b> image on a screen, the object must lie between <span class="math-eq">F₁ (15 cm)</span> and <span class="math-eq">2F₁ (30 cm)</span>. Only <b>24 cm</b> satisfies <span class="math-eq">15 cm &lt; u &lt; 30 cm</span>.</p>`
+          },
+          {
+            num: 6, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Refractive Index & Speed of Light', tags: ['Numerical'],
+            question: 'The refractive index of glass with respect to air is <b>3/2</b> and the refractive index of water with respect to air is <b>4/3</b>. What is the ratio of the speed of light in glass to the speed of light in water?',
+            options: ['9 : 8', '8 : 9', '2 : 1', '1 : 2'],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) 8 : 9</b></p>
+              <ol class="list-decimal ml-5 mt-2 space-y-1">
+                <li>Since <span class="math-eq">n = c / v</span>, speed <span class="math-eq">v ∝ 1/n</span>.</li>
+                <li><span class="math-eq">v_glass / v_water = n_water / n_glass = (4/3) / (3/2) = 8 / 9</span>.</li>
+              </ol>`
+          },
+
+          // --- 3 ASSERTION-REASON ---
+          {
+            num: 7, type: 'A-R', marks: 1, difficulty: 'Moderate', topic: 'Refraction through Glass Slab', tags: ['Conceptual'],
+            question: '<b>Assertion (A):</b> Light rays undergo lateral displacement when passing obliquely through a rectangular glass slab.<br><b>Reason (R):</b> The emergent ray bends towards the normal when it passes from glass to air.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) A is true, but R is false.</b></p>
+              <p class="mt-1">Light rays indeed undergo lateral displacement through a rectangular glass slab because the two opposite faces are parallel. However, when the ray passes from glass (optically denser) to air (optically rarer), it bends <b>away from the normal</b>, not towards it.</p>`
+          },
+          {
+            num: 8, type: 'A-R', marks: 1, difficulty: 'HOTS', topic: 'Lens Image Brightness', tags: ['Analytical'],
+            question: '<b>Assertion (A):</b> If the lower half of a convex lens is covered with opaque black paper, only the upper half of the object’s image is formed on the screen.<br><b>Reason (R):</b> Light rays from every point of the object pass through the entire aperture of the lens to form a complete image.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 3,
+            solution: `
+              <p><b>Correct Option: (D) A is false, but R is true.</b></p>
+              <p class="mt-1">Covering half of a convex lens still produces a <b>complete image</b> of the object because light rays from every point of the object refract through the uncovered half. Only the <b>brightness/intensity</b> of the image decreases by half.</p>`
+          },
+          {
+            num: 9, type: 'A-R', marks: 1, difficulty: 'Easy', topic: 'Sign Convention', tags: ['Conceptual'],
+            question: '<b>Assertion (A):</b> A convex lens has a positive focal length and positive optical power.<br><b>Reason (R):</b> According to the New Cartesian Sign Convention, the principal focus F₂ of a convex lens lies to the right of its optical centre.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 0,
+            solution: `
+              <p><b>Correct Option: (A) Both A and R are true, and R is the correct explanation of A.</b></p>
+              <p class="mt-1">Distances measured in the direction of incident light (to the right of optical centre O) are positive. Since F₂ lies on the right, <span class="math-eq">f &gt; 0</span> and <span class="math-eq">P = 1/f &gt; 0</span>.</p>`
+          },
+
+          // --- 6 TWO-MARK QUESTIONS ---
+          {
+            num: 10, type: '2M', marks: 2, difficulty: 'HOTS', topic: 'Convex Mirror Properties', tags: ['Analytical', 'Application'],
+            question: '(i) An object is placed at a distance of 15 cm in front of a convex mirror. Which of the two distances — <b>(a) 10 cm</b> or <b>(b) 20 cm</b> — can represent the distance of the image formed? Give reason. (1M)<br>(ii) State why a convex mirror is preferred as a rear-view mirror in vehicles. (1M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>(a) 10 cm</b> is the only possible image distance. For a convex mirror, magnification <span class="math-eq">m = −v/u</span> is always positive and less than 1 (image is always diminished), which requires <span class="math-eq">|v| &lt; |u|</span>. Since <span class="math-eq">|u| = 15 cm</span>, <span class="math-eq">|v|</span> must be less than 15 cm.</li>
+                <li>A convex mirror is preferred as a rear-view mirror because: (a) it always produces a <b>virtual and erect</b> image, and (b) its outward curvature gives a <b>wider field of view</b> to monitor traffic behind.</li>
+              </ol>`
+          },
+          {
+            num: 11, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Refraction through Glass Slab', tags: ['Diagram', 'Conceptual'],
+            svg: 'light_glass_slab',
+            question: 'Observe the given ray diagram of refraction through a rectangular glass slab.<br>(a) State the relationship between angle of incidence <span class="math-eq">∠i</span> and angle of emergence <span class="math-eq">∠e</span>.<br>(b) List two factors on which the lateral displacement <span class="math-eq">d</span> depends.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b><span class="math-eq">∠i = ∠e</span></b> (the emergent ray is parallel to the incident ray because the two refracting faces are parallel and the bending at the two interfaces is equal and opposite).</li>
+                <li>Lateral displacement <span class="math-eq">d</span> increases with: (i) <b>thickness</b> of the glass slab, (ii) <b>angle of incidence</b>, and (iii) <b>refractive index</b> of the glass. (Any two)</li>
+              </ol>`
+          },
+          {
+            num: 12, type: '2M', marks: 2, difficulty: 'Easy', topic: 'Optical Density vs Mass Density', tags: ['Conceptual'],
+            question: 'Kerosene floats on water, yet a ray of light travelling obliquely from water into kerosene bends towards the normal. Explain this observation scientifically.',
+            solution: `
+              <p>Kerosene floats on water because its <b>mass density</b> is lower than that of water. However, the refractive index of kerosene (<span class="math-eq">n = 1.44</span>) is greater than that of water (<span class="math-eq">n = 1.33</span>). Thus, kerosene is <b>optically denser</b> than water. When light enters an optically denser medium, its speed decreases and it bends <b>towards the normal</b>.</p>`
+          },
+          {
+            num: 13, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Mirror Ray Diagram', tags: ['Diagram'],
+            svg: 'light_concave_ray',
+            question: 'In the given diagram, an object AB is placed between C and F of a concave mirror.<br>(a) Trace the path of the given ray after reflection and state where a second ray passing through F would go.<br>(b) State the position, size, and nature of the final image formed.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>The ray parallel to the principal axis reflects and passes through the <b>principal focus F</b>. A second ray passing through F reflects <b>parallel to the principal axis</b>.</li>
+                <li>The two reflected rays intersect <b>beyond C</b>. The image formed is <b>real, inverted, and enlarged</b>.</li>
+              </ol>`
+          },
+          {
+            num: 14, type: '2M', marks: 2, difficulty: 'HOTS', topic: 'Magnification Sign Analysis', tags: ['Analytical'],
+            question: 'The linear magnification produced by a spherical mirror is <b>+3</b>. Analyse this value to state: (i) type of mirror, (ii) nature of image, (iii) position of the object relative to the mirror, and (iv) whether the image can be captured on a screen.',
+            solution: `
+              <ul class="list-disc ml-5 space-y-1">
+                <li><b>(i) Type of mirror:</b> Concave mirror (only a concave mirror produces an enlarged virtual image).</li>
+                <li><b>(ii) Nature of image:</b> Virtual, erect, and 3 times enlarged.</li>
+                <li><b>(iii) Object position:</b> Between the Pole (P) and Principal Focus (F).</li>
+                <li><b>(iv) Screen capture:</b> No, because it is a virtual image formed behind the mirror.</li>
+              </ul>`
+          },
+          {
+            num: 15, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Lens Power & Identification', tags: ['Numerical'],
+            question: 'A doctor prescribes a corrective lens of power <b>−2.5 D</b>. Find the focal length of the lens in centimetres. Is the prescribed lens converging or diverging?',
+            solution: `
+              <p>Given: <span class="math-eq">P = −2.5 D</span></p>
+              <p class="mt-1"><span class="math-eq">f = 1 / P = 1 / (−2.5) = −0.4 m = −40 cm</span></p>
+              <p class="mt-1">Since the focal length (and power) is negative, the prescribed lens is a <b>diverging (concave) lens</b>.</p>`
+          },
+
+          // --- 6 THREE-MARK QUESTIONS ---
+          {
+            num: 16, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Concave Mirror Numerical', tags: ['Numerical', 'Analytical'],
+            question: 'An object of height <b>4.0 cm</b> is placed at <b>25.0 cm</b> in front of a concave mirror of focal length <b>15.0 cm</b>.<br>(a) At what distance from the mirror should a screen be placed to obtain a sharp image?<br>(b) Find the nature and size of the image.<br>(c) What happens to the image if the object is moved to 10 cm from the mirror?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Given: <span class="math-eq">h = +4 cm, u = −25 cm, f = −15 cm</span>.<br>
+                <span class="math-eq">1/v = 1/f − 1/u = 1/(−15) − 1/(−25) = (−5 + 3)/75 = −2/75 ⇒ v = −37.5 cm</span>.<br>
+                Screen must be placed <b>37.5 cm in front of the mirror</b>.</li>
+                <li><span class="math-eq">h' = −(v/u)·h = −(−37.5 / −25) × 4 = −6.0 cm</span>. Image is <b>real, inverted, and enlarged (6 cm tall)</b>.</li>
+                <li>At <span class="math-eq">u = −10 cm</span> (between P and F), the image becomes <b>virtual, erect, and magnified</b> behind the mirror, so it can no longer be obtained on the screen.</li>
+              </ol>`
+          },
+          {
+            num: 17, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Convex Lens Numerical', tags: ['Numerical'],
+            question: 'A <b>5 cm</b> tall object is placed perpendicular to the principal axis of a convex lens of focal length <b>20 cm</b>. The distance of the object from the lens is <b>30 cm</b>. Calculate: (i) position of the image, (ii) magnification, and (iii) height of the image.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Given: <span class="math-eq">h = +5 cm, f = +20 cm, u = −30 cm</span>.<br>
+                Lens formula: <span class="math-eq">1/v = 1/f + 1/u = 1/20 + 1/(−30) = (3 − 2)/60 = +1/60 ⇒ v = +60 cm</span> (60 cm on the opposite side).</li>
+                <li>Magnification: <span class="math-eq">m = v / u = +60 / (−30) = −2</span>.</li>
+                <li>Image height: <span class="math-eq">h' = m × h = −2 × 5 = −10 cm</span> (real, inverted, and twice the size).</li>
+              </ol>`
+          },
+          {
+            num: 18, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Concave Lens Numerical', tags: ['Numerical'],
+            question: 'A concave lens of focal length <b>15 cm</b> forms an image at <b>10 cm</b> from the lens.<br>(a) How far is the object placed from the lens?<br>(b) Calculate the magnification produced.<br>(c) State the nature and relative size of the image.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>A concave lens always forms a virtual image on the same side, so <span class="math-eq">f = −15 cm, v = −10 cm</span>.<br>
+                <span class="math-eq">1/u = 1/v − 1/f = 1/(−10) − 1/(−15) = (−3 + 2)/30 = −1/30 ⇒ u = −30 cm</span> (object is 30 cm in front of the lens).</li>
+                <li><span class="math-eq">m = v / u = (−10) / (−30) = +1/3 ≈ +0.33</span>.</li>
+                <li>The image is <b>virtual, erect, and diminished</b> (one-third the size of the object).</li>
+              </ol>`
+          },
+          {
+            num: 19, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Refractive Index Numerical', tags: ['Numerical', 'Analytical'],
+            question: 'The absolute refractive indices of diamond and crown glass are <b>2.42</b> and <b>1.52</b> respectively. Speed of light in vacuum is <span class="math-eq">3 × 10⁸ m/s</span>.<br>(a) Calculate the speed of light in diamond.<br>(b) Find the refractive index of diamond with respect to crown glass.<br>(c) In which of the two media does light bend more when entering from air at the same angle of incidence? Why?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><span class="math-eq">v_diamond = c / n_d = (3 × 10⁸) / 2.42 ≈ 1.24 × 10⁸ m/s</span>.</li>
+                <li><span class="math-eq">n_dg = n_diamond / n_glass = 2.42 / 1.52 ≈ 1.59</span>.</li>
+                <li>Light bends more in <b>diamond</b> because it has a higher refractive index (greater optical density), causing a larger reduction in speed and a smaller angle of refraction.</li>
+              </ol>`
+          },
+          {
+            num: 20, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Uses of Spherical Mirrors', tags: ['Application'],
+            question: 'Identify the type of spherical mirror used in each of the following and justify your choice:<br>(a) Headlights of a car<br>(b) Solar furnace<br>(c) Dentist’s inspection mirror',
+            solution: `
+              <ul class="list-disc ml-5 space-y-1.5">
+                <li><b>(a) Concave mirror:</b> When the bulb is placed at its principal focus F, it reflects a powerful, parallel beam of light to illuminate the road ahead.</li>
+                <li><b>(b) Concave mirror:</b> It converges parallel rays of sunlight from infinity to a sharp point at its focus, generating intense heat.</li>
+                <li><b>(c) Concave mirror:</b> When held close to the tooth (within focal length, between P and F), it forms a <b>virtual, erect, and magnified</b> image of the tooth.</li>
+              </ul>`
+          },
+          {
+            num: 21, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Lens Identification from Table', tags: ['Analytical', 'Application'],
+            question: 'A student records the image distance <span class="math-eq">v</span> for different object distances <span class="math-eq">u</span> using an unknown convex lens: <span class="math-eq">(u = −60, v = +20)</span>, <span class="math-eq">(u = −30, v = +30)</span>, <span class="math-eq">(u = −20, v = +60)</span>, <span class="math-eq">(u = −12, v = +40)</span> (all in cm).<br>(a) Without using the lens formula, find the focal length of the lens.<br>(b) Identify the incorrect observation in the data and justify.<br>(c) Calculate the power of this lens.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>When <span class="math-eq">|u| = |v| = 30 cm</span>, the object is at <span class="math-eq">2F₁</span>. Therefore, <span class="math-eq">2f = 30 cm ⇒ f = +15 cm</span>.</li>
+                <li>The observation <b><span class="math-eq">(u = −12 cm, v = +40 cm)</span> is incorrect</b>. Since <span class="math-eq">|u| = 12 cm &lt; f (15 cm)</span>, the object lies between O and F₁, so the image must be <b>virtual on the same side (<span class="math-eq">v</span> must be negative, −60 cm)</b>.</li>
+                <li><span class="math-eq">P = 100 / f(cm) = 100 / 15 = +6.67 D</span>.</li>
+              </ol>`
+          },
+
+          // --- 1 CASE-BASED QUESTION (4 MARKS) ---
+          {
+            num: 22, type: 'Case', marks: 4, difficulty: 'HOTS', topic: 'Case Study: Automotive Optics & Mirrors', tags: ['Case-Based', 'Numerical'],
+            question: '<b>Read the passage and answer the questions that follow:</b><br>Modern automobiles rely heavily on curved mirrors for safety. A bus driver notices a car approaching from behind in his wing mirror, which has a radius of curvature of <b>3.0 m</b>. At a certain instant, the car is <b>4.5 m</b> behind the wing mirror. Meanwhile, the bus’s front headlamp uses a parabolic/concave reflector of focal length <b>12 cm</b> to project light onto the highway.<br>(a) Identify the type of mirror used as the wing mirror and find its focal length. (1M)<br>(b) Calculate the exact position of the car’s image seen in the wing mirror. (1.5M)<br>(c) Find the magnification of the car’s image and explain why wing mirrors carry the warning: <i>"Objects in mirror are closer than they appear."</i> (1.5M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Wing mirror is a <b>convex mirror</b>. Focal length <span class="math-eq">f = +R/2 = +3.0 / 2 = +1.5 m</span>.</li>
+                <li>Given <span class="math-eq">u = −4.5 m, f = +1.5 m</span>.<br>
+                <span class="math-eq">1/v = 1/f − 1/u = 1/1.5 − 1/(−4.5) = 1/1.5 + 1/4.5 = (3 + 1)/4.5 = 4/4.5</span><br>
+                <span class="math-eq">v = +4.5 / 4 = +1.125 m</span> (behind the mirror).</li>
+                <li>Magnification <span class="math-eq">m = −v/u = −(1.125)/(−4.5) = +0.25</span>. Because the convex mirror forms a <b>diminished image</b> (<span class="math-eq">m = 0.25</span>), the human brain interprets smaller vehicles as being farther away than they actually are—hence the safety warning.</li>
+              </ol>`
+          },
+
+          // --- 3 FIVE-MARK QUESTIONS ---
+          {
+            num: 23, type: '5M', marks: 5, difficulty: 'HOTS', topic: 'Lens Combination & Object Shift', tags: ['Numerical', 'Analytical'],
+            question: '(a) Define 1 dioptre of power of a lens. (1M)<br>(b) Two thin lenses of focal lengths <b>+25 cm</b> and <b>−50 cm</b> are placed in contact. Find the net power and effective focal length of the combination. Does the combination behave as converging or diverging? (2M)<br>(c) An object of height <b>3 cm</b> is placed <b>75 cm</b> in front of this lens combination. Calculate the position and height of the final image. (2M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>1 dioptre (1 D)</b> is the power of a lens whose focal length is <b>1 metre</b> (<span class="math-eq">1 D = 1 m⁻¹</span>).</li>
+                <li><span class="math-eq">P₁ = 100 / (+25) = +4 D</span>; <span class="math-eq">P₂ = 100 / (−50) = −2 D</span>.<br>
+                Net power <span class="math-eq">P = P₁ + P₂ = +4 − 2 = +2 D</span>.<br>
+                Effective focal length <span class="math-eq">f = 100 / 2 = +50 cm</span>. Since <span class="math-eq">P &gt; 0</span>, it behaves as a <b>converging lens</b>.</li>
+                <li>Given <span class="math-eq">u = −75 cm, f = +50 cm, h = +3 cm</span>.<br>
+                <span class="math-eq">1/v = 1/50 + 1/(−75) = (3 − 2)/150 = +1/150 ⇒ v = +150 cm</span>.<br>
+                <span class="math-eq">h' = (v/u)·h = (150 / −75) × 3 = −6 cm</span> (real, inverted, 6 cm tall).</li>
+              </ol>`
+          },
+          {
+            num: 24, type: '5M', marks: 5, difficulty: 'HOTS', topic: 'Mirror Formula & Two-Case Analysis', tags: ['Numerical', 'Analytical'],
+            question: 'A concave mirror has a focal length of <b>20 cm</b>. Find the <b>two possible positions</b> of an object in front of this mirror for which the size of the image formed is <b>twice</b> the size of the object. In each case, state the position and nature of the image formed.',
+            solution: `
+              <p>Given: <span class="math-eq">f = −20 cm</span>. Since image is twice the size, <span class="math-eq">|m| = 2</span>, giving two cases:</p>
+              <div class="mt-2 space-y-2">
+                <div><b>Case 1: Real and inverted image (<span class="math-eq">m = −2</span>)</b><br>
+                <span class="math-eq">−v/u = −2 ⇒ v = 2u</span>.<br>
+                Substitute in <span class="math-eq">1/v + 1/u = 1/f</span>: <span class="math-eq">1/(2u) + 1/u = 1/(−20) ⇒ 3/(2u) = −1/20 ⇒ u = −30 cm</span>.<br>
+                Image distance <span class="math-eq">v = 2(−30) = −60 cm</span> (60 cm in front of mirror, real &amp; inverted).</div>
+                <div><b>Case 2: Virtual and erect image (<span class="math-eq">m = +2</span>)</b><br>
+                <span class="math-eq">−v/u = +2 ⇒ v = −2u</span>.<br>
+                Substitute in mirror formula: <span class="math-eq">1/(−2u) + 1/u = 1/(−20) ⇒ 1/(2u) = −1/20 ⇒ u = −10 cm</span>.<br>
+                Image distance <span class="math-eq">v = −2(−10) = +20 cm</span> (20 cm behind the mirror, virtual &amp; erect).</div>
+              </div>`
+          },
+          {
+            num: 25, type: '5M', marks: 5, difficulty: 'Moderate', topic: 'Complete Lens & Refraction Review', tags: ['Conceptual', 'Numerical'],
+            question: '(a) State the two laws of refraction of light. (2M)<br>(b) A convex lens forms a real and inverted image of a needle at a distance of <b>50 cm</b> from it. Where is the needle placed in front of the convex lens if the image is equal to the size of the object? Also find the power of the lens. (3M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>Laws of Refraction:</b> (i) The incident ray, the refracted ray, and the normal to the interface of two transparent media at the point of incidence all lie in the same plane. (ii) Snell’s Law: The ratio of sine of angle of incidence to the sine of angle of refraction is constant for a given colour of light and pair of media (<span class="math-eq">sin i / sin r = constant</span>).</li>
+                <li>For a real, inverted, same-size image, <span class="math-eq">m = −1 ⇒ v/u = −1 ⇒ u = −v</span>. Given <span class="math-eq">v = +50 cm</span>, so object is placed at <b><span class="math-eq">u = −50 cm</span></b> (at <span class="math-eq">2F₁</span>).</li>
+                <li>Since <span class="math-eq">2f = 50 cm ⇒ f = +25 cm = +0.25 m</span>.<br>
+                Power <span class="math-eq">P = 1 / f = 1 / 0.25 = +4 D</span>.</li>
+              </ol>`
+          }
+        ]
+      },
+
+      /* =====================================================================
+         CHAPTER 2 (NCERT CH 10): THE HUMAN EYE AND THE COLOURFUL WORLD
+         ===================================================================== */
+      {
+        id: 'human_eye',
+        ncertNum: 'Chapter 10',
+        title: 'Human Eye & Colourful World',
+        shortTitle: 'Human Eye',
+        accent: 'violet',
+        gradient: 'from-violet-600 to-purple-600',
+        badgeBg: 'bg-violet-100 text-violet-800 dark:bg-violet-950/70 dark:text-violet-300',
+        description: 'Structure of human eye, accommodation, myopia, hypermetropia, presbyopia, cataract, prism refraction & dispersion, rainbow formation, atmospheric refraction, and scattering of light.',
+        questions: [
+          // --- 6 MCQs ---
+          {
+            num: 1, type: 'MCQ', marks: 1, difficulty: 'Moderate', topic: 'Dispersion by a Prism', tags: ['Conceptual'],
+            question: 'A student passes <b>monochromatic red light</b> through a glass prism instead of white light. What will the student observe on the screen?',
+            options: [
+              'A spectrum of seven colours.',
+              'A spectrum of three primary colours.',
+              'A single red-coloured spot, deviated from its original path.',
+              'White light with reduced intensity.'
+            ],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) A single red-coloured spot, deviated from its original path.</b></p>
+              <p class="mt-1">Monochromatic light consists of a single wavelength/colour, so it cannot split (disperse) into multiple colours. However, because the prism’s two refracting faces are inclined, the red ray still undergoes refraction and <b>angular deviation</b>.</p>`
+          },
+          {
+            num: 2, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Human Eye Accommodation', tags: ['Analytical'],
+            question: 'When a person shifts their gaze from reading a textbook held at 25 cm to looking at a distant mountain, what happens to the <b>ciliary muscles</b> and the <b>focal length</b> of the crystalline lens?',
+            options: [
+              'Ciliary muscles contract; focal length decreases.',
+              'Ciliary muscles relax; focal length increases.',
+              'Ciliary muscles relax; focal length decreases.',
+              'Ciliary muscles contract; focal length remains unchanged.'
+            ],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) Ciliary muscles relax; focal length increases.</b></p>
+              <p class="mt-1">To focus on distant objects, ciliary muscles <b>relax</b>, pulling the lens thinner (decreasing curvature). Consequently, the <b>focal length increases</b> so parallel rays focus sharply on the retina.</p>`
+          },
+          {
+            num: 3, type: 'MCQ', marks: 1, difficulty: 'Easy', topic: 'Structure of Human Eye', tags: ['Conceptual'],
+            question: 'Most of the refraction of light rays entering the human eye occurs at the:',
+            options: ['Crystalline lens', 'Outer surface of the cornea', 'Iris', 'Pupil'],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) Outer surface of the cornea</b></p>
+              <p class="mt-1">The outer surface of the cornea causes the maximum refraction of incoming light rays due to the large refractive index jump from air to cornea. The crystalline lens only provides finer focal length adjustment.</p>`
+          },
+          {
+            num: 4, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Corrective Lens Calculation', tags: ['Numerical'],
+            question: 'The far point of a myopic person is <b>80 cm</b> in front of the eye. The nature and power of the lens required to correct this defect are:',
+            options: ['Convex lens, +1.25 D', 'Concave lens, −1.25 D', 'Concave lens, −0.80 D', 'Convex lens, +0.80 D'],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) Concave lens, −1.25 D</b></p>
+              <p class="mt-1">For distant objects (<span class="math-eq">u = −∞</span>), the virtual image must form at the far point (<span class="math-eq">v = −80 cm = −0.8 m</span>).<br>
+              <span class="math-eq">1/f = 1/(−0.8) − 1/(−∞) ⇒ f = −0.8 m</span>.<br>
+              <span class="math-eq">P = 1/f = 1/(−0.8) = −1.25 D</span> (concave lens).</p>`
+          },
+          {
+            num: 5, type: 'MCQ', marks: 1, difficulty: 'Moderate', topic: 'Scattering of Light', tags: ['Application'],
+            question: 'Why does the sky appear dark instead of blue to an astronaut orbiting the Earth in space?',
+            options: [
+              'Sunlight does not reach outer space.',
+              'Space has a high concentration of dust particles.',
+              'There is no atmosphere in space to scatter sunlight.',
+              'Blue light is absorbed by the spacecraft windows.'
+            ],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) There is no atmosphere in space to scatter sunlight.</b></p>
+              <p class="mt-1">Without atmospheric gas molecules and fine particles, no scattering of shorter-wavelength blue light occurs, so the sky appears completely dark.</p>`
+          },
+          {
+            num: 6, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Dispersion in a Prism', tags: ['Diagram', 'Analytical'],
+            svg: 'eye_prism_disp',
+            question: 'In the given dispersion diagram of white light through prism ABC, which statement correctly identifies rays <b>X</b> and <b>Y</b>?',
+            options: [
+              'X is Violet (minimum wavelength), Y is Red (maximum wavelength).',
+              'X is Red (least deviated), Y is Violet (most deviated).',
+              'X is Blue (most deviated), Y is Red (least deviated).',
+              'Both X and Y travel at the same speed inside glass.'
+            ],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) X is Red (least deviated), Y is Violet (most deviated).</b></p>
+              <p class="mt-1">Inside glass, red light travels fastest (lowest refractive index) and bends the <b>least</b> (top ray X), whereas violet light travels slowest and bends the <b>most</b> (bottom ray Y).</p>`
+          },
+
+          // --- 3 ASSERTION-REASON ---
+          {
+            num: 7, type: 'A-R', marks: 1, difficulty: 'Moderate', topic: 'Atmospheric Refraction', tags: ['Conceptual'],
+            question: '<b>Assertion (A):</b> Stars twinkle at night, whereas planets do not twinkle.<br><b>Reason (R):</b> Planets are much closer to Earth and act as extended sources of light, so variations in light from individual point sources average out to zero.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 0,
+            solution: `
+              <p><b>Correct Option: (A) Both A and R are true, and R is the correct explanation of A.</b></p>
+              <p class="mt-1">Stars behave as point sources whose light flickers due to continuously changing atmospheric refractive index. Planets act as collections of numerous point sources whose fluctuations cancel out.</p>`
+          },
+          {
+            num: 8, type: 'A-R', marks: 1, difficulty: 'HOTS', topic: 'Eye Image Distance', tags: ['Analytical'],
+            question: '<b>Assertion (A):</b> When we increase the distance of an object from a normal human eye, the image distance inside the eye increases.<br><b>Reason (R):</b> The ciliary muscles adjust the focal length of the eye lens so that the image always forms sharply on the retina.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 3,
+            solution: `
+              <p><b>Correct Option: (D) A is false, but R is true.</b></p>
+              <p class="mt-1">The distance between the eye lens and the retina is <b>fixed</b> (~2.3 cm). Therefore, the image distance remains <b>constant</b>; the eye adjusts its focal length (accommodation) instead.</p>`
+          },
+          {
+            num: 9, type: 'A-R', marks: 1, difficulty: 'Easy', topic: 'Scattering & Danger Signals', tags: ['Application'],
+            question: '<b>Assertion (A):</b> Danger signal lights on tall towers and traffic signals are red in colour.<br><b>Reason (R):</b> Red light has the longest wavelength in the visible spectrum and is scattered the least by fog or smoke.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 0,
+            solution: `
+              <p><b>Correct Option: (A) Both A and R are true, and R is the correct explanation of A.</b></p>
+              <p class="mt-1">Because red light has a wavelength about 1.8 times greater than blue light, it undergoes minimal scattering in fog/smoke and remains clearly visible from long distances.</p>`
+          },
+
+          // --- 6 TWO-MARK QUESTIONS ---
+          {
+            num: 10, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Prism vs Glass Slab', tags: ['Conceptual'],
+            question: 'Give scientific reasons for the following observations:<br>(a) A glass prism deviates a ray of white light passing through it, whereas a rectangular glass slab does not produce angular deviation.<br>(b) Danger signal lights installed at high-rise buildings are always red in colour.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>In a rectangular glass slab, opposite refracting faces are <b>parallel</b>, so the bending at the second face cancels the bending at the first face (zero angular deviation). In a triangular prism, the two refracting faces are <b>inclined at an angle (∠A)</b>, causing the ray to bend towards the base at both faces, producing net angular deviation.</li>
+                <li>Red light has the <b>longest wavelength</b> in the visible spectrum, so it is <b>least scattered</b> by fog, mist, or smoke and can be seen clearly from a great distance.</li>
+              </ol>`
+          },
+          {
+            num: 11, type: '2M', marks: 2, difficulty: 'Easy', topic: 'Least Distance of Distinct Vision', tags: ['Conceptual'],
+            question: 'Why is a normal human eye unable to see clearly an object placed closer than <b>25 cm</b> from it?',
+            solution: `
+              <p>To focus on very close objects, the ciliary muscles must contract to make the eye lens thicker and reduce its focal length. However, the ciliary muscles cannot contract beyond a certain limit, so the focal length of the eye lens cannot be decreased below a minimum value. Consequently, rays from objects closer than 25 cm fail to focus on the retina, causing blurred vision and eye strain.</p>`
+          },
+          {
+            num: 12, type: '2M', marks: 2, difficulty: 'HOTS', topic: 'Myopia Diagram Diagnosis', tags: ['Diagram', 'Analytical'],
+            svg: 'eye_myopia',
+            question: 'Study the given ray diagram of a defective human eye.<br>(a) Identify the defect of vision shown and state its two possible anatomical causes.<br>(b) Why does a concave lens correct this defect?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>The defect is <b>Myopia (near-sightedness)</b> because parallel rays from infinity focus in front of the retina. Causes: (i) <b>excessive curvature</b> of the eye lens, or (ii) <b>elongation of the eyeball</b>.</li>
+                <li>A concave lens diverges the incoming parallel rays slightly before they enter the eye, shifting the focal point backward precisely onto the retina.</li>
+              </ol>`
+          },
+          {
+            num: 13, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Bifocal Lenses & Presbyopia', tags: ['Application'],
+            question: 'An elderly person wears spectacles with <b>bifocal lenses</b>. Explain the optical construction of bifocal lenses and state the two biological causes of presbyopia.',
+            solution: `
+              <ul class="list-disc ml-5 space-y-1.5">
+                <li><b>Bifocal lens construction:</b> The <b>upper portion</b> is a <b>concave lens</b> (facilitates distant vision) and the <b>lower portion</b> is a <b>convex lens</b> (facilitates near vision/reading).</li>
+                <li><b>Causes of Presbyopia:</b> (i) Gradual weakening of the ciliary muscles, and (ii) diminishing flexibility of the crystalline eye lens with ageing.</li>
+              </ul>`
+          },
+          {
+            num: 14, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Tyndall Effect', tags: ['Application'],
+            question: 'What is the <b>Tyndall effect</b>? Explain how the colour of scattered light depends on the size of the scattering particles in the atmosphere.',
+            solution: `
+              <p>The phenomenon of scattering of light by colloidal particles, making the path of a light beam visible, is called the <b>Tyndall effect</b> (e.g., sunlight through a dense forest canopy).</p>
+              <p class="mt-1"><b>Particle-size dependence:</b> Very fine particles scatter shorter wavelengths (mainly <b>blue</b>); larger particles scatter longer wavelengths (red/orange); very large particles scatter all wavelengths equally so the scattered light appears <b>white</b> (e.g., clouds).</p>`
+          },
+          {
+            num: 15, type: '2M', marks: 2, difficulty: 'HOTS', topic: 'Advance Sunrise & Delayed Sunset', tags: ['Analytical'],
+            question: 'By how much total time is the duration of daylight increased every day due to atmospheric refraction? Briefly explain the reason.',
+            solution: `
+              <p>The duration of daylight increases by approximately <b>4 minutes</b> every day (2 minutes before actual sunrise + 2 minutes after actual sunset).</p>
+              <p class="mt-1"><b>Reason:</b> When the Sun is slightly below the horizon, sunlight entering Earth’s atmosphere travels from optically rarer upper layers to optically denser lower layers, bending continuously towards the normal. To an observer, the rays appear to come from an <b>apparent position above the horizon</b>.</p>`
+          },
+
+          // --- 6 THREE-MARK QUESTIONS ---
+          {
+            num: 16, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Hypermetropia Numerical', tags: ['Numerical'],
+            question: 'The near point of a hypermetropic eye is <b>1 m</b>.<br>(a) Calculate the focal length and power of the corrective lens required to read a book comfortably at <b>25 cm</b>.<br>(b) Where does this corrective lens form the virtual image of the book?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Given: <span class="math-eq">u = −25 cm</span>, <span class="math-eq">v = −1 m = −100 cm</span>.<br>
+                Using lens formula: <span class="math-eq">1/f = 1/v − 1/u = 1/(−100) − 1/(−25) = (−1 + 4)/100 = +3/100</span>.<br>
+                <span class="math-eq">f = +100/3 = +33.33 cm = +0.333 m</span>.<br>
+                Power <span class="math-eq">P = 1/f(m) = +3.0 D</span> (convex lens).</li>
+                <li>The convex lens forms a virtual, erect image of the book at <b>1 m (the defective near point)</b> in front of the eye, which the eye lens can then focus clearly onto the retina.</li>
+              </ol>`
+          },
+          {
+            num: 17, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Rainbow Formation Diagram', tags: ['Diagram', 'Conceptual'],
+            svg: 'eye_raindrop',
+            question: 'Observe the diagram showing sunlight interacting with a suspended raindrop.<br>(a) Name the optical phenomena occurring at points <b>P</b>, <b>Q</b>, and <b>R</b>.<br>(b) State two essential conditions required to observe a rainbow in the sky.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>At P:</b> Refraction and Dispersion of sunlight.<br>
+                <b>At Q:</b> Internal reflection.<br>
+                <b>At R:</b> Refraction (light emerges into air towards the observer’s eye).</li>
+                <li><b>Essential conditions:</b> (i) Presence of tiny suspended water droplets in the atmosphere (e.g., after a rain shower), and (ii) the <b>Sun must be behind the observer</b> (a rainbow is always formed opposite to the Sun).</li>
+              </ol>`
+          },
+          {
+            num: 18, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Presbyopia Dual Prescription', tags: ['Numerical'],
+            question: 'A person needs a lens of power <b>−5.5 D</b> for correcting his distant vision and a lens of power <b>+1.5 D</b> for correcting his near vision.<br>(a) Name the defect(s) of vision he is suffering from.<br>(b) Calculate the focal lengths (in cm) of both lenses required.<br>(c) Which lens is fitted in the lower half of his spectacles?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>He suffers from <b>Presbyopia</b> (a combination of both myopia and hypermetropia).</li>
+                <li>Distant vision: <span class="math-eq">f₁ = 100 / (−5.5) = −18.18 cm</span> (concave lens).<br>
+                Near vision: <span class="math-eq">f₂ = 100 / (+1.5) = +66.67 cm</span> (convex lens).</li>
+                <li>The <b>convex lens (+1.5 D)</b> is fitted in the lower half of his bifocal spectacles for reading.</li>
+              </ol>`
+          },
+          {
+            num: 19, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Newton’s Recombination Experiment', tags: ['Conceptual', 'Analytical'],
+            question: 'Describe Isaac Newton’s classic two-prism experiment to prove that sunlight is made up of seven colours. What happens if the second identical prism is placed <b>upright</b> (same orientation) instead of inverted?',
+            solution: `
+              <ul class="list-disc ml-5 space-y-1.5">
+                <li>Newton allowed sunlight to pass through a glass prism P₁ to obtain a 7-colour spectrum (VIBGYOR). He then placed a second identical prism P₂ in an <b>inverted position</b> next to P₁. All seven colours recombined inside P₂ and emerged as a single beam of <b>white light</b>.</li>
+                <li>If P₂ is placed <b>upright</b> (same orientation as P₁), no further splitting into new colours occurs—instead, the existing seven colours get <b>further deviated and more widely separated</b>.</li>
+              </ul>`
+          },
+          {
+            num: 20, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Pupil & Iris Regulation', tags: ['Application'],
+            question: '(a) Explain why you experience momentary blindness when you step out of bright sunlight into a dimly lit cinema hall. (1.5M)<br>(b) Differentiate between the functions of the <b>retina</b> and the <b>optic nerve</b>. (1.5M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>In bright sunlight, the <b>iris</b> contracts the <b>pupil</b> to a very small opening to limit light entering the eye. When you suddenly enter a dark room, very little light enters through the tiny pupil. It takes a few moments for the iris to relax and dilate the pupil so enough light reaches the retina.</li>
+                <li><b>Retina:</b> Acts as a light-sensitive screen containing cells that convert the real, inverted optical image into electrical signals.<br>
+                <b>Optic nerve:</b> Transmits these electrical signals from the retina to the brain for interpretation.</li>
+              </ol>`
+          },
+          {
+            num: 21, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Apparent Star Position & Hot Air', tags: ['Analytical'],
+            question: '(a) Why do objects seen through the turbulent stream of hot air rising above a campfire appear to waver or flicker? (1.5M)<br>(b) Does a star near the horizon appear higher or lower than its actual position? Explain why. (1.5M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Hot air just above the fire is less dense and has a slightly lower refractive index than the cooler air above it. Because this hot air stream is continuously moving (non-stationary), the refractive index fluctuates randomly, causing the apparent position of objects seen through it to waver.</li>
+                <li>A star appears <b>slightly higher</b> than its actual position because starlight entering the atmosphere bends continuously <b>towards the normal</b> as it passes into layers of progressively higher refractive index.</li>
+              </ol>`
+          },
+
+          // --- 1 CASE-BASED QUESTION (4 MARKS) ---
+          {
+            num: 22, type: 'Case', marks: 4, difficulty: 'HOTS', topic: 'Case Study: LASIK & Refractive Defects', tags: ['Case-Based', 'Numerical'],
+            question: '<b>Read the passage and answer the following questions:</b><br>LASIK is a modern surgical procedure that uses a precision laser to reshape the cornea so that light rays focus accurately onto the retina, correcting myopia, hypermetropia, and presbyopia. A 15-year-old student, Ananya, sitting on the last bench of her classroom, struggles to read the blackboard clearly, although she can read her notebook effortlessly. Her eye check-up reveals that her far point has shifted to <b>1.2 m</b>.<br>(a) What is the primary optical role of the cornea in the human eye? (1M)<br>(b) Identify the refractive defect Ananya has and calculate the power of the corrective spectacle lens she needs. (2M)<br>(c) How would LASIK surgery modify the curvature of Ananya’s cornea to correct her vision without spectacles? (1M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>The cornea forms the transparent front bulge of the eyeball and performs <b>most of the refraction</b> of light rays entering the eye.</li>
+                <li>Ananya suffers from <b>Myopia</b>. With <span class="math-eq">u = −∞</span> and <span class="math-eq">v = −1.2 m</span>:<br>
+                <span class="math-eq">1/f = 1/(−1.2) − 1/(−∞) ⇒ f = −1.2 m</span>.<br>
+                Power <span class="math-eq">P = 1 / (−1.2) = −0.83 D</span> (concave lens).</li>
+                <li>In myopia, the eye has excessive converging power (too much curvature). LASIK <b>flattens (decreases the curvature of)</b> the cornea slightly to increase the eye’s focal length so distant rays focus on the retina.</li>
+              </ol>`
+          },
+
+          // --- 3 FIVE-MARK QUESTIONS ---
+          {
+            num: 23, type: '5M', marks: 5, difficulty: 'HOTS', topic: 'Myopia vs Hypermetropia Deep Dive', tags: ['Numerical', 'Analytical'],
+            question: '(a) A student cannot see objects placed beyond <b>2 m</b> distinctly, while his grandfather cannot read a newspaper held closer than <b>50 cm</b>. Identify the defects of both individuals and calculate the exact power of corrective lenses required by each. (3M)<br>(b) What is <b>cataract</b>? Can it be corrected using spherical spectacle lenses? Explain how vision is restored in cataract patients. (2M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>Student (Myopia):</b> <span class="math-eq">u = −∞, v = −2 m ⇒ f = −2 m</span>.<br>
+                Power <span class="math-eq">P = 1/(−2) = −0.5 D</span> (concave lens).<br>
+                <b>Grandfather (Hypermetropia):</b> <span class="math-eq">u = −25 cm, v = −50 cm</span>.<br>
+                <span class="math-eq">1/f = 1/(−50) − 1/(−25) = (−1 + 2)/50 = +1/50 ⇒ f = +50 cm = +0.5 m</span>.<br>
+                Power <span class="math-eq">P = 1/(+0.5) = +2.0 D</span> (convex lens).</li>
+                <li><b>Cataract</b> is an age-related condition in which the crystalline eye lens becomes milky and cloudy, causing partial or complete loss of vision. It <b>cannot</b> be corrected by spectacles because the lens itself loses transparency. Vision is restored through <b>cataract surgery</b>, where the cloudy natural lens is replaced with an artificial intraocular lens.</li>
+              </ol>`
+          },
+          {
+            num: 24, type: '5M', marks: 5, difficulty: 'Moderate', topic: 'Prism Refraction & Dispersion', tags: ['Conceptual', 'Analytical'],
+            question: '(a) Define the terms: (i) Angle of prism, (ii) Angle of deviation, and (iii) Dispersion of light. (3M)<br>(b) Explain why white light splits into seven colours when passing through a glass prism, even though all colours travel at the same speed in vacuum. (2M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>(i) Angle of prism (∠A):</b> The angle between the two inclined lateral refracting faces of a prism.<br>
+                <b>(ii) Angle of deviation (∠D):</b> The angle between the direction of the incident ray (produced forward) and the emergent ray (produced backward).<br>
+                <b>(iii) Dispersion:</b> The splitting of white light into its seven constituent colours (VIBGYOR) upon passing through a refracting medium like a prism.</li>
+                <li>Although all colours travel at <span class="math-eq">3 × 10⁸ m/s</span> in vacuum, inside a transparent medium like glass they travel at <b>different speeds</b> (glass has slightly different refractive indices for different wavelengths). Violet slows down the most and bends through the largest angle, while red slows down the least and bends the least—causing the colours to emerge along distinct paths.</li>
+              </ol>`
+          },
+          {
+            num: 25, type: '5M', marks: 5, difficulty: 'HOTS', topic: 'Scattering & Atmospheric Optics Synthesis', tags: ['Application', 'Analytical'],
+            question: '(a) Explain why the clear daytime sky appears blue, while the sky appears dark to passengers flying at very high altitudes. (2.5M)<br>(b) If the Earth’s atmosphere suddenly disappeared, state <b>three</b> optical phenomena from Chapter 10 that would no longer be observed. Justify each briefly. (2.5M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Air molecules and fine atmospheric particles have sizes smaller than the wavelength of visible light, so they scatter shorter wavelengths (blue) much more strongly than longer wavelengths (red). This scattered blue light enters our eyes. At very high altitudes, the atmosphere is extremely thin, so scattering is negligible and the sky looks dark.</li>
+                <li>Without an atmosphere: (i) <b>No blue sky</b> (no air molecules to scatter blue light), (ii) <b>No twinkling of stars</b> (no atmospheric refraction by layers of varying refractive index), and (iii) <b>No advance sunrise or delayed sunset</b> (sunlight would travel in straight lines without bending over the horizon).</li>
+              </ol>`
+          }
+        ]
+      },
+
+      /* =====================================================================
+         CHAPTER 3 (NCERT CH 11): ELECTRICITY
+         ===================================================================== */
+      {
+        id: 'electricity',
+        ncertNum: 'Chapter 11',
+        title: 'Electricity',
+        shortTitle: 'Electricity',
+        accent: 'cyan',
+        gradient: 'from-cyan-600 to-blue-600',
+        badgeBg: 'bg-cyan-100 text-cyan-800 dark:bg-cyan-950/70 dark:text-cyan-300',
+        description: 'Electric current & charge, potential difference, Ohm’s law & V–I graphs, resistivity & factors affecting resistance, series/parallel circuits, Joule’s heating, fuse, and electric power & kWh.',
+        questions: [
+          // --- 6 MCQs ---
+          {
+            num: 1, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Wire Stretching & Parallel Combination', tags: ['Numerical', 'Analytical'],
+            question: 'A piece of wire of resistance <b>R</b> is cut into <b>five equal parts</b>. These parts are then connected in parallel. If the equivalent resistance of this combination is <b>R′</b>, then the ratio <b>R / R′</b> is:',
+            options: ['1 / 25', '1 / 5', '5', '25'],
+            correct: 3,
+            solution: `
+              <p><b>Correct Option: (D) 25</b></p>
+              <ol class="list-decimal ml-5 mt-2 space-y-1">
+                <li>Since <span class="math-eq">R ∝ l</span>, each of the 5 equal parts has resistance <span class="math-eq">r = R / 5</span>.</li>
+                <li>When 5 identical resistors of value <span class="math-eq">r</span> are connected in parallel: <span class="math-eq">R' = r / 5 = (R / 5) / 5 = R / 25</span>.</li>
+                <li>Hence, <span class="math-eq">R / R' = 25</span>.</li>
+              </ol>`
+          },
+          {
+            num: 2, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Electric Power Rating', tags: ['Numerical'],
+            question: 'An electric bulb is rated <b>220 V and 100 W</b>. When it is operated on <b>110 V</b>, the power consumed will be:',
+            options: ['100 W', '75 W', '50 W', '25 W'],
+            correct: 3,
+            solution: `
+              <p><b>Correct Option: (D) 25 W</b></p>
+              <ol class="list-decimal ml-5 mt-2 space-y-1">
+                <li>Resistance of the bulb filament: <span class="math-eq">R = V² / P = (220)² / 100 = 484 Ω</span>.</li>
+                <li>At <span class="math-eq">V' = 110 V</span>, power <span class="math-eq">P' = (V')² / R = (110)² / 484 = 12100 / 484 = 25 W</span>.</li>
+                <li><i>Shortcut:</i> Since <span class="math-eq">P ∝ V²</span>, halving the voltage reduces power to <span class="math-eq">1/4</span>th (<span class="math-eq">100 / 4 = 25 W</span>).</li>
+              </ol>`
+          },
+          {
+            num: 3, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'V–I Graph Analysis', tags: ['Graph', 'Analytical'],
+            svg: 'elec_vi_graph',
+            question: 'The V–I graph for two combinations (series and parallel) of two resistors is shown by Lines A and B. Which line represents the <b>series combination</b> and why?',
+            options: [
+              'Line A, because slope (V/I) gives resistance and Line A has greater slope.',
+              'Line B, because slope (V/I) gives resistance and Line B has smaller slope.',
+              'Line A, because series combination has lower equivalent resistance.',
+              'Line B, because current is higher in series combination.'
+            ],
+            correct: 0,
+            solution: `
+              <p><b>Correct Option: (A) Line A, because slope (V/I) gives resistance and Line A has greater slope.</b></p>
+              <p class="mt-1">On a V (y-axis) vs I (x-axis) graph, <span class="math-eq">Slope = ΔV / ΔI = R</span>. Series combination always has a higher equivalent resistance than parallel, so the steeper line (<b>Line A</b>) represents the series combination.</p>`
+          },
+          {
+            num: 4, type: 'MCQ', marks: 1, difficulty: 'Easy', topic: 'Electric Power Formulas', tags: ['Conceptual'],
+            question: 'Which of the following terms does <b>NOT</b> represent electrical power in a circuit?',
+            options: ['I²R', 'IR²', 'VI', 'V² / R'],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) IR²</b></p>
+              <p class="mt-1">Electric power is given by <span class="math-eq">P = VI = I²R = V²/R</span>. The expression <span class="math-eq">IR²</span> is dimensionally incorrect for power.</p>`
+          },
+          {
+            num: 5, type: 'MCQ', marks: 1, difficulty: 'Moderate', topic: 'Joule’s Law of Heating', tags: ['Numerical', 'Analytical'],
+            question: 'Two conducting wires of the same material, equal lengths, and equal diameters are first connected in <b>series</b> and then in <b>parallel</b> across the same potential difference. The ratio of heat produced in series and parallel combinations in the same time is:',
+            options: ['1 : 2', '2 : 1', '1 : 4', '4 : 1'],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) 1 : 4</b></p>
+              <p class="mt-1">For same voltage <span class="math-eq">V</span> and time <span class="math-eq">t</span>, <span class="math-eq">H = (V²/R)t ⇒ H ∝ 1/R</span>.<br>
+              Series: <span class="math-eq">R_s = 2R</span>; Parallel: <span class="math-eq">R_p = R/2</span>.<br>
+              <span class="math-eq">H_s / H_p = R_p / R_s = (R/2) / (2R) = 1 / 4</span>.</p>`
+          },
+          {
+            num: 6, type: 'MCQ', marks: 1, difficulty: 'Moderate', topic: 'Quantisation of Charge', tags: ['Numerical'],
+            question: 'A current of <b>0.8 A</b> flows through a metallic filament for <b>10 seconds</b>. How many electrons pass through any cross-section of the filament during this time? (<span class="math-eq">e = 1.6 × 10⁻¹⁹ C</span>)',
+            options: ['5 × 10¹⁸', '5 × 10¹⁹', '1.28 × 10¹⁹', '8 × 10¹⁸'],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) 5 × 10¹⁹</b></p>
+              <p class="mt-1"><span class="math-eq">Q = I × t = 0.8 × 10 = 8 C</span>.<br>
+              Number of electrons <span class="math-eq">n = Q / e = 8 / (1.6 × 10⁻¹⁹) = 5 × 10¹⁹</span>.</p>`
+          },
+
+          // --- 3 ASSERTION-REASON ---
+          {
+            num: 7, type: 'A-R', marks: 1, difficulty: 'Moderate', topic: 'Alloys in Heating Devices', tags: ['Conceptual'],
+            question: '<b>Assertion (A):</b> Heating elements of electric irons and toasters are made of alloys like nichrome rather than pure metals.<br><b>Reason (R):</b> Alloys have higher resistivity than their constituent pure metals and do not oxidise (burn) readily at high temperatures.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 0,
+            solution: `
+              <p><b>Correct Option: (A) Both A and R are true, and R is the correct explanation of A.</b></p>
+              <p class="mt-1">High resistivity produces substantial heat (<span class="math-eq">H = I²Rt</span>), and resistance to oxidation ensures the coil does not burn out at red-hot temperatures.</p>`
+          },
+          {
+            num: 8, type: 'A-R', marks: 1, difficulty: 'HOTS', topic: 'Resistivity vs Resistance', tags: ['Analytical'],
+            question: '<b>Assertion (A):</b> When a copper wire is stretched to double its original length, its electrical resistivity becomes four times.<br><b>Reason (R):</b> Electrical resistivity is an intrinsic property of a material that depends on the nature of the material and temperature, not on its dimensions.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 3,
+            solution: `
+              <p><b>Correct Option: (D) A is false, but R is true.</b></p>
+              <p class="mt-1">Stretching a wire to double its length halves its cross-sectional area, making its <b>resistance</b> 4 times larger—but its <b>resistivity (ρ)</b> remains completely unchanged at constant temperature.</p>`
+          },
+          {
+            num: 9, type: 'A-R', marks: 1, difficulty: 'Easy', topic: 'Ammeter & Voltmeter', tags: ['Conceptual'],
+            question: '<b>Assertion (A):</b> An ammeter is always connected in series, whereas a voltmeter is always connected in parallel in a circuit.<br><b>Reason (R):</b> An ammeter has very low resistance so it does not alter circuit current, while a voltmeter has very high resistance so it draws negligible current.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 0,
+            solution: `
+              <p><b>Correct Option: (A) Both A and R are true, and R is the correct explanation of A.</b></p>
+              <p class="mt-1">Both statements are scientifically accurate and R directly explains why ammeters and voltmeters are wired in series and parallel respectively.</p>`
+          },
+
+          // --- 6 TWO-MARK QUESTIONS ---
+          {
+            num: 10, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Series-Parallel Circuit', tags: ['Numerical'],
+            question: 'In a circuit, a resistor A of <b>2 Ω</b> is connected in series with a parallel combination of two identical resistors B and C of <b>2 Ω</b> each.<br>(i) Calculate the total effective resistance of the combination.<br>(ii) Determine the maximum current that flows through resistor A if connected to a <b>4 V</b> battery.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Parallel combination of B and C: <span class="math-eq">1/R_p = 1/2 + 1/2 = 1 ⇒ R_p = 1 Ω</span>.<br>
+                Total effective resistance: <span class="math-eq">R_eq = R_A + R_p = 2 + 1 = 3 Ω</span>.</li>
+                <li>Current through A (total circuit current): <span class="math-eq">I = V / R_eq = 4 / 3 ≈ 1.33 A</span>.</li>
+              </ol>`
+          },
+          {
+            num: 11, type: '2M', marks: 2, difficulty: 'HOTS', topic: 'Wire Dimension Scaling', tags: ['Numerical', 'Analytical'],
+            question: 'A cylindrical wire of length <span class="math-eq">l</span> and diameter <span class="math-eq">d</span> has a resistance of <b>16 Ω</b>. What will be the resistance of another wire of the same material having length <span class="math-eq">l/2</span> and diameter <span class="math-eq">2d</span>?',
+            solution: `
+              <p>Resistance <span class="math-eq">R = ρl / A = 4ρl / (πd²)</span>.</p>
+              <p class="mt-1">For the new wire: <span class="math-eq">l' = l/2</span> and <span class="math-eq">d' = 2d ⇒ A' = 4A</span>.</p>
+              <p class="mt-1"><span class="math-eq">R' = ρ(l/2) / (4A) = (1/8) · (ρl/A) = R / 8 = 16 / 8 = 2 Ω</span>.</p>`
+          },
+          {
+            num: 12, type: '2M', marks: 2, difficulty: 'Easy', topic: 'Cord vs Heating Element', tags: ['Conceptual'],
+            question: 'Why does the connecting cord of an electric heater not glow, while the heating element glows red-hot even though the same current flows through both?',
+            solution: `
+              <p>By Joule’s law of heating, <span class="math-eq">H = I²Rt</span>. Both the cord and the heating element are in series and carry the exact same current <span class="math-eq">I</span>. However, the connecting cord is made of thick <b>copper</b> (extremely low resistance), producing negligible heat, whereas the heating element is made of <b>nichrome</b> (very high resistance), generating enormous heat that makes it glow.</p>`
+          },
+          {
+            num: 13, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Potential Difference & Work', tags: ['Numerical'],
+            question: 'Define <b>1 volt</b>. How much work is done in moving <span class="math-eq">3 × 10¹⁹</span> electrons between two points having a potential difference of <b>12 V</b>?',
+            solution: `
+              <p><b>1 Volt:</b> Potential difference between two points is 1 V if 1 joule of work is done in moving 1 coulomb of charge between them (<span class="math-eq">1 V = 1 J/C</span>).</p>
+              <p class="mt-1">Total charge <span class="math-eq">Q = n·e = (3 × 10¹⁹) × (1.6 × 10⁻¹⁹) = 4.8 C</span>.<br>
+              Work done <span class="math-eq">W = V × Q = 12 × 4.8 = 57.6 J</span>.</p>`
+          },
+          {
+            num: 14, type: '2M', marks: 2, difficulty: 'HOTS', topic: 'Designing Target Resistance', tags: ['Analytical'],
+            question: 'Show mathematically how you would connect <b>three resistors of 6 Ω each</b> to obtain a total effective resistance of: (i) <b>9 Ω</b>, and (ii) <b>4 Ω</b>.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>To get 9 Ω:</b> Connect two 6 Ω resistors in <b>parallel</b> (<span class="math-eq">R_p = 6/2 = 3 Ω</span>) and join this combination in <b>series</b> with the third 6 Ω resistor (<span class="math-eq">3 + 6 = 9 Ω</span>).</li>
+                <li><b>To get 4 Ω:</b> Connect two 6 Ω resistors in <b>series</b> (<span class="math-eq">R_s = 6 + 6 = 12 Ω</span>) and join this combination in <b>parallel</b> with the third 6 Ω resistor (<span class="math-eq">1/R = 1/12 + 1/6 = 3/12 ⇒ R = 4 Ω</span>).</li>
+              </ol>`
+          },
+          {
+            num: 15, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Incandescent Bulb Design', tags: ['Application'],
+            question: '(a) Why is tungsten used almost exclusively for filaments of incandescent bulbs?<br>(b) Why are such bulbs filled with chemically inactive gases like nitrogen and argon?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Tungsten has a very <b>high melting point (3380 °C)</b> and high resistivity, so it becomes white-hot and emits light without melting.</li>
+                <li>Chemically inactive nitrogen and argon prevent oxidation/evaporation of the hot tungsten filament, thereby <b>prolonging the life</b> of the bulb.</li>
+              </ol>`
+          },
+
+          // --- 6 THREE-MARK QUESTIONS ---
+          {
+            num: 16, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Fuse Wire Rating & Evaluation', tags: ['Application', 'Numerical'],
+            question: '(i) Two fuse wires A and B are made of the same material and have the same length, but A is <b>thicker</b> than B. Which one has the higher current rating? Which would you choose for a <b>100 W</b> table lamp circuit? Justify. (1.5M)<br>(ii) A novice electrician suggested using a <b>5 A</b> fuse for an electric room heater rated <b>2.2 kW</b> operated at <b>220 V</b>. Evaluate his suggestion with mathematical calculations. (1.5M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Thicker wire <b>A</b> has a larger cross-sectional area, lower resistance (<span class="math-eq">R ∝ 1/A</span>), and dissipates heat faster, so <b>A has the higher current rating</b>. For a 100 W table lamp (draws only <span class="math-eq">100/220 ≈ 0.45 A</span>), thinner wire <b>B</b> (lower rating) should be chosen so it melts promptly during a fault.</li>
+                <li>Current drawn by room heater: <span class="math-eq">I = P / V = 2200 W / 220 V = 10 A</span>.<br>
+                Since the operating current (10 A) exceeds the 5 A fuse rating, the 5 A fuse will <b>immediately melt and blow out</b>. The electrician’s suggestion is <b>incorrect</b>; a 15 A fuse (or >10 A fuse) must be used.</li>
+              </ol>`
+          },
+          {
+            num: 17, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Five-Resistor Network', tags: ['Diagram', 'Numerical'],
+            svg: 'elec_circuit_five',
+            question: 'In the given resistor network connected across a <b>12 V</b> supply between A and B:<br>(a) Calculate the total equivalent resistance between A and B.<br>(b) Find the total current flowing through the circuit.<br>(c) Calculate the potential difference across the 10 Ω resistor.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Left parallel block: <span class="math-eq">1/R' = 1/10 + 1/40 = 5/40 ⇒ R' = 8 Ω</span>.<br>
+                Right parallel block: <span class="math-eq">1/R'' = 1/30 + 1/20 + 1/60 = (2+3+1)/60 = 6/60 ⇒ R'' = 10 Ω</span>.<br>
+                Total resistance: <span class="math-eq">R_eq = R' + R'' = 8 + 10 = 18 Ω</span>.</li>
+                <li>Total current: <span class="math-eq">I = V / R_eq = 12 / 18 = 2/3 ≈ 0.67 A</span>.</li>
+                <li>Potential difference across left block (same across 10 Ω and 40 Ω): <span class="math-eq">V' = I × R' = (2/3) × 8 = 16/3 ≈ 5.33 V</span>.</li>
+              </ol>`
+          },
+          {
+            num: 18, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Parallel Bulbs Limit', tags: ['Numerical'],
+            question: 'Several electric LED lamps designed to be used on a <b>220 V</b> electric supply line are rated <b>10 W</b> each. How many such lamps can be connected in parallel across the two wires of a 220 V line if the maximum allowable current is <b>5 A</b>?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Current drawn by one 10 W lamp: <span class="math-eq">I₁ = P / V = 10 / 220 = 1/22 A</span>.</li>
+                <li>Total allowable current <span class="math-eq">I_max = 5 A</span>.</li>
+                <li>Number of lamps in parallel: <span class="math-eq">n = I_max / I₁ = 5 / (1/22) = 5 × 22 = 110 lamps</span>.</li>
+              </ol>`
+          },
+          {
+            num: 19, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Comparing Power in 2 Ω Resistor', tags: ['Numerical', 'Analytical'],
+            question: 'Compare the power used in the <b>2 Ω</b> resistor in each of the following circuits:<br>(i) a <b>6 V</b> battery in series with <b>1 Ω</b> and <b>2 Ω</b> resistors, and<br>(ii) a <b>4 V</b> battery in parallel with <b>12 Ω</b> and <b>2 Ω</b> resistors.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>Case (i) Series:</b> <span class="math-eq">R_s = 1 + 2 = 3 Ω</span>. Current <span class="math-eq">I = 6 / 3 = 2 A</span>.<br>
+                Power in 2 Ω resistor: <span class="math-eq">P₁ = I²R = (2)² × 2 = 8 W</span>.</li>
+                <li><b>Case (ii) Parallel:</b> Voltage across 2 Ω resistor is directly <span class="math-eq">4 V</span>.<br>
+                Power in 2 Ω resistor: <span class="math-eq">P₂ = V² / R = (4)² / 2 = 16 / 2 = 8 W</span>.</li>
+                <li><b>Comparison:</b> The power consumed in the 2 Ω resistor is <b>equal (8 W each, ratio 1 : 1)</b> in both circuits.</li>
+              </ol>`
+          },
+          {
+            num: 20, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Electricity Bill Calculation', tags: ['Numerical', 'Application'],
+            question: 'In a household, two LED bulbs of <b>20 W</b> each are used for <b>6 hours/day</b>, an electric refrigerator of <b>400 W</b> runs for <b>10 hours/day</b>, and an electric iron of <b>1000 W</b> is used for <b>1 hour/day</b>. Calculate the total electricity bill for the month of April (30 days) at <b>₹ 6.50 per kWh</b>.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Daily energy of 2 bulbs: <span class="math-eq">2 × 20 W × 6 h = 240 Wh = 0.24 kWh</span>.</li>
+                <li>Daily energy of refrigerator: <span class="math-eq">400 W × 10 h = 4000 Wh = 4.00 kWh</span>.</li>
+                <li>Daily energy of iron: <span class="math-eq">1000 W × 1 h = 1000 Wh = 1.00 kWh</span>.</li>
+                <li>Total daily energy = <span class="math-eq">0.24 + 4.00 + 1.00 = 5.24 kWh</span>.</li>
+                <li>Energy in 30 days = <span class="math-eq">5.24 × 30 = 157.2 kWh</span>.</li>
+                <li>Total Cost = <span class="math-eq">157.2 × ₹ 6.50 = ₹ 1,021.80</span>.</li>
+              </ol>`
+          },
+          {
+            num: 21, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Joule Heating & Potential Difference', tags: ['Numerical'],
+            question: '<b>100 J</b> of heat is produced each second in a <b>4 Ω</b> resistance.<br>(a) Find the current flowing through the resistor.<br>(b) Calculate the potential difference across the resistor.<br>(c) How much charge flows through it in 1 minute?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Given <span class="math-eq">H = 100 J, t = 1 s, R = 4 Ω</span>.<br>
+                From <span class="math-eq">H = I²Rt ⇒ I = √(H / Rt) = √(100 / 4) = √25 = 5 A</span>.</li>
+                <li>Potential difference: <span class="math-eq">V = I × R = 5 × 4 = 20 V</span>.</li>
+                <li>Charge in 1 min (60 s): <span class="math-eq">Q = I × t = 5 × 60 = 300 C</span>.</li>
+              </ol>`
+          },
+
+          // --- 1 CASE-BASED QUESTION (4 MARKS) ---
+          {
+            num: 22, type: 'Case', marks: 4, difficulty: 'HOTS', topic: 'Case Study: Multi-Mode Electric Hot Plate', tags: ['Case-Based', 'Numerical'],
+            question: '<b>Read the passage and answer the following questions:</b><br>A kitchen hot plate connected to a <b>220 V</b> supply line has two identical nichrome heating coils, <b>A</b> and <b>B</b>, each of resistance <b>24 Ω</b>. A rotary knob allows the user to operate the hot plate in three modes: <b>Low</b> (coils A and B in series), <b>Medium</b> (only coil A), and <b>High</b> (coils A and B in parallel).<br>(a) Why are household appliances wired in parallel rather than series? Give two reasons. (1M)<br>(b) Calculate the current drawn from the 220 V line in <b>Low</b> mode and <b>High</b> mode. (2M)<br>(c) Find the ratio of power dissipated in High mode to Low mode. (1M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Parallel wiring ensures: (i) every appliance receives the full <b>220 V</b> potential difference and operates independently with its own switch, and (ii) failure of one appliance does not break the circuit for others.</li>
+                <li><b>Low mode (Series):</b> <span class="math-eq">R_s = 24 + 24 = 48 Ω ⇒ I_low = 220 / 48 = 4.58 A</span>.<br>
+                <b>High mode (Parallel):</b> <span class="math-eq">R_p = 24 / 2 = 12 Ω ⇒ I_high = 220 / 12 = 18.33 A</span>.</li>
+                <li>Since <span class="math-eq">P = V² / R</span>, <span class="math-eq">P_high / P_low = R_s / R_p = 48 / 12 = 4 : 1</span>.</li>
+              </ol>`
+          },
+
+          // --- 3 FIVE-MARK QUESTIONS ---
+          {
+            num: 23, type: '5M', marks: 5, difficulty: 'HOTS', topic: 'Mixed Circuit with Unknown Resistor', tags: ['Diagram', 'Numerical'],
+            svg: 'elec_circuit_mixed',
+            question: '(a) Define electric power. Derive its expressions <span class="math-eq">P = I²R</span> and <span class="math-eq">P = V²/R</span> starting from Joule’s Law of Heating. (2M)<br>(b) In the given circuit, a <b>2 Ω</b> resistor is connected in series with a parallel combination of a <b>5 Ω</b> resistor and an unknown resistor <b>R</b> across a DC voltage source <b>V</b>. If the current through the 2 Ω resistor is <b>4 A</b> and through the 5 Ω resistor is <b>2.4 A</b>:<br>(i) Calculate the potential difference across the parallel combination.<br>(ii) Find the value of the unknown resistance <b>R</b>.<br>(iii) Determine the total battery voltage <b>V</b>. (3M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>Electric Power</b> is the rate of dissipation/consumption of electrical energy (<span class="math-eq">P = H/t</span>). From Joule’s law, <span class="math-eq">H = I²Rt ⇒ P = H/t = I²R</span>. Substituting <span class="math-eq">I = V/R</span> gives <span class="math-eq">P = (V/R)²·R = V²/R</span>.</li>
+                <li><b>(i) PD across parallel combination:</b> <span class="math-eq">V_p = I₅ × 5 Ω = 2.4 × 5 = 12 V</span>.<br>
+                <b>(ii) Unknown resistance R:</b> Current through R is <span class="math-eq">I_R = I_total − I₅ = 4 − 2.4 = 1.6 A</span>.<br>
+                Since R is in parallel with 5 Ω, PD across R is also 12 V: <span class="math-eq">R = V_p / I_R = 12 / 1.6 = 7.5 Ω</span>.<br>
+                <b>(iii) Total battery voltage V:</b> PD across 2 Ω resistor is <span class="math-eq">V₂ = 4 × 2 = 8 V</span>.<br>
+                Total voltage <span class="math-eq">V = V₂ + V_p = 8 + 12 = 20 V</span>.</li>
+              </ol>`
+          },
+          {
+            num: 24, type: '5M', marks: 5, difficulty: 'HOTS', topic: 'Series Dropping Resistors for Rated Bulbs', tags: ['Numerical', 'Analytical'],
+            question: '(a) State the commercial unit of electrical energy and express <b>1 kWh</b> in Joules. (1.5M)<br>(b) Two electric bulbs P and Q are rated <b>(24 W, 12 V)</b> and <b>(10 W, 10 V)</b> respectively. They are connected in parallel branches across a <b>20 V</b> supply mains, with series resistors <span class="math-eq">R₁</span> and <span class="math-eq">R₂</span> placed in their respective branches so that both bulbs operate strictly at their rated voltages.<br>(i) Calculate the operating current for bulb P and bulb Q.<br>(ii) Determine the required values of <span class="math-eq">R₁</span> and <span class="math-eq">R₂</span>.<br>(iii) Calculate the total power consumed by the entire circuit. (3.5M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Commercial unit: <b>kilowatt-hour (kWh)</b>.<br>
+                <span class="math-eq">1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J</span>.</li>
+                <li><b>(i) Operating currents:</b><br>
+                For Bulb P: <span class="math-eq">I_P = P_P / V_P = 24 / 12 = 2 A</span>.<br>
+                For Bulb Q: <span class="math-eq">I_Q = P_Q / V_Q = 10 / 10 = 1 A</span>.</li>
+                <li><b>(ii) Dropping resistors:</b><br>
+                Voltage drop needed across <span class="math-eq">R₁ = 20 − 12 = 8 V ⇒ R₁ = 8 / 2 = 4 Ω</span>.<br>
+                Voltage drop needed across <span class="math-eq">R₂ = 20 − 10 = 10 V ⇒ R₂ = 10 / 1 = 10 Ω</span>.</li>
+                <li><b>(iii) Total power consumed:</b><br>
+                Total current from 20 V mains <span class="math-eq">I_total = I_P + I_Q = 2 + 1 = 3 A</span>.<br>
+                <span class="math-eq">P_total = V × I_total = 20 × 3 = 60 W</span>.</li>
+              </ol>`
+          },
+          {
+            num: 25, type: '5M', marks: 5, difficulty: 'Moderate', topic: 'Resistivity Numerical & Ohm’s Law', tags: ['Numerical', 'Conceptual'],
+            question: '(a) State Ohm’s law. Why is the condition "constant temperature" essential in its statement? (2M)<br>(b) A copper wire has diameter <b>0.5 mm</b> and resistivity <span class="math-eq">1.6 × 10⁻⁸ Ω·m</span>. What will be the length of this wire to make its resistance <b>10 Ω</b>? How much does the resistance change if the diameter is doubled? (3M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>Ohm’s Law:</b> The potential difference V across the ends of a metallic conductor is directly proportional to the current I flowing through it, provided its temperature remains constant (<span class="math-eq">V = IR</span>). If temperature changes, the resistance R of the conductor changes and the ratio V/I ceases to be constant.</li>
+                <li>Given: <span class="math-eq">d = 0.5 mm = 5 × 10⁻⁴ m ⇒ r = 2.5 × 10⁻⁴ m</span>, <span class="math-eq">ρ = 1.6 × 10⁻⁸ Ω·m</span>, <span class="math-eq">R = 10 Ω</span>.<br>
+                Area <span class="math-eq">A = πr² = 3.14 × (2.5 × 10⁻⁴)² = 1.9625 × 10⁻⁷ m²</span>.<br>
+                Length <span class="math-eq">l = RA / ρ = (10 × 1.9625 × 10⁻⁷) / (1.6 × 10⁻⁸) ≈ 122.7 m</span>.</li>
+                <li>Since <span class="math-eq">R ∝ 1/d²</span>, doubling the diameter makes resistance <b>one-fourth</b>: <span class="math-eq">R_new = 10 / 4 = 2.5 Ω</span> (reduces by 7.5 Ω).</li>
+              </ol>`
+          }
+        ]
+      },
+
+      /* =====================================================================
+         CHAPTER 4 (NCERT CH 12): MAGNETIC EFFECTS OF ELECTRIC CURRENT
+         ===================================================================== */
+      {
+        id: 'magnetism',
+        ncertNum: 'Chapter 12',
+        title: 'Magnetic Effects of Current',
+        shortTitle: 'Magnetism',
+        accent: 'emerald',
+        gradient: 'from-emerald-600 to-teal-600',
+        badgeBg: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300',
+        description: 'Magnetic field & field lines, Oersted’s experiment, Right-Hand Thumb Rule, circular loop, solenoid & electromagnet, Fleming’s Left-Hand Rule, and domestic electric circuits & safety.',
+        questions: [
+          // --- 6 MCQs ---
+          {
+            num: 1, type: 'MCQ', marks: 1, difficulty: 'Easy', topic: 'Circular Coil Magnetic Field', tags: ['Conceptual'],
+            question: 'Which of the following factors directly <b>increases</b> the magnetic field strength at the centre of a current-carrying circular coil?',
+            options: [
+              'Decreasing the number of turns',
+              'Decreasing the current',
+              'Increasing the number of turns',
+              'Reversing the direction of current'
+            ],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) Increasing the number of turns</b></p>
+              <p class="mt-1">The magnetic field at the centre of a circular coil is directly proportional to both the current <span class="math-eq">I</span> and the number of turns <span class="math-eq">n</span> (since fields of all turns add up in the same direction).</p>`
+          },
+          {
+            num: 2, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Fleming’s Left-Hand Rule', tags: ['Analytical'],
+            question: 'A positively charged alpha-particle projected towards <b>West</b> is deflected towards <b>North</b> by a uniform magnetic field. The direction of the magnetic field is:',
+            options: ['Towards South', 'Towards East', 'Downward', 'Upward'],
+            correct: 3,
+            solution: `
+              <p><b>Correct Option: (D) Upward</b></p>
+              <p class="mt-1">Since an alpha-particle is positively charged, conventional current is towards <b>West</b> (middle finger). Force/deflection is towards <b>North</b> (thumb). By Fleming’s Left-Hand Rule, the forefinger (magnetic field) points vertically <b>Upward</b>.</p>`
+          },
+          {
+            num: 3, type: 'MCQ', marks: 1, difficulty: 'Moderate', topic: 'Solenoid Magnetic Field', tags: ['Conceptual'],
+            question: 'The magnetic field inside a long, straight current-carrying solenoid:',
+            options: [
+              'Is zero',
+              'Decreases as we move towards its ends',
+              'Increases as we move towards its ends',
+              'Is uniform (same at all points inside)'
+            ],
+            correct: 3,
+            solution: `
+              <p><b>Correct Option: (D) Is uniform (same at all points inside)</b></p>
+              <p class="mt-1">Inside a long solenoid, the magnetic field lines are parallel, equidistant straight lines, indicating a <b>uniform magnetic field</b> throughout the interior.</p>`
+          },
+          {
+            num: 4, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Electron Beam in Magnetic Field', tags: ['Analytical'],
+            question: 'An electron beam moving horizontally from the back wall towards the front wall of a room is deflected to your <b>right side</b> by a strong magnetic field. The direction of the magnetic field is:',
+            options: ['Vertically upward', 'Vertically downward', 'Towards left', 'Towards front wall'],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) Vertically downward</b></p>
+              <p class="mt-1">Electrons move from back to front ⇒ conventional current flows from <b>front to back</b> (middle finger). Force is to the <b>right</b> (thumb). Applying Fleming’s Left-Hand Rule, the forefinger (magnetic field) points <b>vertically downward</b>.</p>`
+          },
+          {
+            num: 5, type: 'MCQ', marks: 1, difficulty: 'Easy', topic: 'Domestic Circuits & Short Circuit', tags: ['Conceptual'],
+            question: 'At the time of an electric <b>short-circuit</b> in a domestic circuit, the current in the circuit:',
+            options: [
+              'Reduces substantially',
+              'Does not change',
+              'Increases heavily and abruptly',
+              'Becomes zero immediately before the fuse melts'
+            ],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) Increases heavily and abruptly</b></p>
+              <p class="mt-1">During a short-circuit, the live wire and neutral wire come into direct contact, dropping circuit resistance nearly to zero and causing an abrupt surge of very high current.</p>`
+          },
+          {
+            num: 6, type: 'MCQ', marks: 1, difficulty: 'HOTS', topic: 'Straight Conductor Field Strength', tags: ['Diagram', 'Analytical'],
+            svg: 'mag_straight_wire',
+            question: 'A long vertical wire carries upward current <span class="math-eq">I</span> piercing a horizontal plane. Comparing points <b>P</b> (at distance <span class="math-eq">r₁</span>) and <b>Q</b> (at distance <span class="math-eq">r₂ &gt; r₁</span>), which statement is correct?',
+            options: [
+              'Field lines are clockwise from above, and field is stronger at Q.',
+              'Field lines are anti-clockwise from above, and field is stronger at P.',
+              'Field lines are clockwise from above, and field is stronger at P.',
+              'Field lines are anti-clockwise from above, and field is equal at P and Q.'
+            ],
+            correct: 1,
+            solution: `
+              <p><b>Correct Option: (B) Field lines are anti-clockwise from above, and field is stronger at P.</b></p>
+              <p class="mt-1">By the Right-Hand Thumb Rule (thumb upward), curled fingers show <b>anti-clockwise</b> field lines when viewed from above. Magnetic field strength decreases with distance (<span class="math-eq">B ∝ 1/r</span>), so it is stronger at closer point <b>P</b>.</p>`
+          },
+
+          // --- 3 ASSERTION-REASON ---
+          {
+            num: 7, type: 'A-R', marks: 1, difficulty: 'Moderate', topic: 'Magnetic Field Lines', tags: ['Conceptual'],
+            question: '<b>Assertion (A):</b> No two magnetic field lines ever intersect each other.<br><b>Reason (R):</b> If two magnetic field lines intersected, a compass needle placed at the point of intersection would have to point in two different directions simultaneously, which is impossible.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 0,
+            solution: `
+              <p><b>Correct Option: (A) Both A and R are true, and R is the correct explanation of A.</b></p>
+              <p class="mt-1">Magnetic field at any point has a unique direction; hence field lines can never cross.</p>`
+          },
+          {
+            num: 8, type: 'A-R', marks: 1, difficulty: 'HOTS', topic: 'Domestic Earth Wire', tags: ['Application'],
+            question: '<b>Assertion (A):</b> Metallic bodies of high-power appliances like electric irons and refrigerators are connected to the green earth wire.<br><b>Reason (R):</b> The earth wire provides a high-resistance path that blocks leakage current from flowing to the ground.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 2,
+            solution: `
+              <p><b>Correct Option: (C) A is true, but R is false.</b></p>
+              <p class="mt-1">The earth wire provides a <b>low-resistance conducting path</b> to the ground, keeping the metallic body at earth’s potential (0 V) and protecting the user from severe electric shock.</p>`
+          },
+          {
+            num: 9, type: 'A-R', marks: 1, difficulty: 'HOTS', topic: 'Force on Parallel Current', tags: ['Analytical'],
+            question: '<b>Assertion (A):</b> A proton moving parallel to a uniform magnetic field experiences zero magnetic force.<br><b>Reason (R):</b> The magnetic force on a current-carrying conductor or moving charge is maximum when it moves perpendicular to the magnetic field and zero when parallel to it.',
+            options: [
+              'Both A and R are true, and R is the correct explanation of A.',
+              'Both A and R are true, but R is not the correct explanation of A.',
+              'A is true, but R is false.',
+              'A is false, but R is true.'
+            ],
+            correct: 0,
+            solution: `
+              <p><b>Correct Option: (A) Both A and R are true, and R is the correct explanation of A.</b></p>
+              <p class="mt-1">Magnetic force acts only on the component of motion/current perpendicular to the magnetic field. Parallel motion (<span class="math-eq">θ = 0°</span>) results in zero deflection/force.</p>`
+          },
+
+          // --- 6 TWO-MARK QUESTIONS ---
+          {
+            num: 10, type: '2M', marks: 2, difficulty: 'Easy', topic: 'Properties of Magnetic Field Lines', tags: ['Conceptual'],
+            question: 'List any <b>four</b> important properties of magnetic field lines around a bar magnet.',
+            solution: `
+              <ul class="list-disc ml-5 space-y-1">
+                <li>Outside the magnet, they emerge from the <b>North pole</b> and merge at the <b>South pole</b>.</li>
+                <li>Inside the magnet, they run from South to North—forming <b>continuous closed curves</b>.</li>
+                <li>Crowding (closeness) of field lines indicates a <b>stronger magnetic field</b> (strongest near poles).</li>
+                <li>No two magnetic field lines ever <b>intersect</b> each other.</li>
+              </ul>`
+          },
+          {
+            num: 11, type: '2M', marks: 2, difficulty: 'HOTS', topic: 'Right-Hand Thumb Rule Application', tags: ['Analytical'],
+            question: 'A current through a horizontal overhead power line flows in the <b>East-to-West</b> direction. Apply the Right-Hand Thumb Rule to determine the direction of the magnetic field at a point: (i) directly <b>below</b> the wire, and (ii) directly <b>above</b> the wire.',
+            solution: `
+              <p>Point your right thumb from East to West (direction of current):</p>
+              <ul class="list-disc ml-5 mt-1 space-y-1">
+                <li><b>(i) Directly below the wire:</b> Magnetic field points towards the <b>South</b>.</li>
+                <li><b>(ii) Directly above the wire:</b> Magnetic field points towards the <b>North</b>.</li>
+              </ul>
+              <p class="mt-1 text-xs opacity-80">(Viewed from the East end, the concentric field lines turn clockwise.)</p>`
+          },
+          {
+            num: 12, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Clock-Face / Circular Loop Rule', tags: ['Analytical'],
+            question: 'Consider a circular loop of wire lying flat in the plane of a horizontal table. Let the current pass through the loop <b>clockwise</b> when viewed from above. Find the direction of the magnetic field: (a) <b>inside</b> the loop, and (b) <b>outside</b> the loop.',
+            solution: `
+              <p>Applying the Right-Hand Thumb Rule to any segment of the clockwise loop:</p>
+              <ul class="list-disc ml-5 mt-1 space-y-1">
+                <li><b>(a) Inside the loop:</b> Directed <b>vertically downwards</b> (into the plane of the table).</li>
+                <li><b>(b) Outside the loop:</b> Directed <b>vertically upwards</b> (out of the plane of the table).</li>
+              </ul>`
+          },
+          {
+            num: 13, type: '2M', marks: 2, difficulty: 'HOTS', topic: 'Solenoid Polarity Diagram', tags: ['Diagram', 'Analytical'],
+            svg: 'mag_solenoid',
+            question: 'Observe the given current-carrying solenoid.<br>(a) Identify the magnetic poles formed at ends <b>X</b> and <b>Y</b>.<br>(b) State two ways to increase the strength of the magnetic field inside this solenoid.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Current enters from the left (+ terminal) going up behind and coming down in front of the coils. Looking from end X, current is clockwise ⇒ <b>X is South pole</b>, and <b>Y is North pole</b>.</li>
+                <li>Strength can be increased by: (i) increasing the <b>current</b>, (ii) increasing the <b>number of turns per unit length</b>, or (iii) inserting a <b>soft iron core</b> inside the solenoid.</li>
+              </ol>`
+          },
+          {
+            num: 14, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Overloading in Domestic Circuits', tags: ['Application'],
+            question: 'An electric oven of <b>2 kW</b> power rating is operated in a domestic circuit (220 V) that has a current rating of <b>5 A</b>. What result do you expect? Explain with calculation.',
+            solution: `
+              <p>Current drawn by the oven: <span class="math-eq">I = P / V = 2000 W / 220 V ≈ 9.09 A</span>.</p>
+              <p class="mt-1">Since <span class="math-eq">9.09 A &gt; 5 A</span> (the circuit’s safe rating), the circuit will suffer from <b>overloading</b>, causing the <b>5 A fuse to melt and blow</b> (or the MCB to trip), cutting off power supply.</p>`
+          },
+          {
+            num: 15, type: '2M', marks: 2, difficulty: 'Moderate', topic: 'Electromagnet vs Permanent Magnet', tags: ['Conceptual'],
+            question: 'Why is <b>soft iron</b> preferred over steel for making the core of an electromagnet? Give two reasons.',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1">
+                <li>Soft iron gets strongly magnetised quickly when current flows through the solenoid coil.</li>
+                <li>Soft iron loses almost all its magnetism immediately when the current is switched off (acts as a controllable temporary magnet), whereas steel retains permanent magnetism.</li>
+              </ol>`
+          },
+
+          // --- 6 THREE-MARK QUESTIONS ---
+          {
+            num: 16, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Proton Beam in Magnetic Field', tags: ['Diagram', 'Analytical'],
+            svg: 'mag_proton_angles',
+            question: '(a) State <b>Fleming’s Left-Hand Rule</b> to determine the direction of force acting on a current-carrying conductor in a magnetic field. (1M)<br>(b) A beam of protons enters a uniform magnetic field horizontally from left to right in three cases (Figures A, B, and C). Identify the figure in which the magnetic force on the proton beam is: (i) <b>maximum</b> and (ii) <b>minimum/zero</b>. Justify your answer. (2M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>Fleming’s Left-Hand Rule:</b> Stretch the thumb, forefinger, and middle finger of the left hand mutually perpendicular to each other. If the forefinger points in the direction of the <b>magnetic field</b> and the middle finger in the direction of <b>current</b>, then the thumb points in the direction of <b>force/motion</b>.</li>
+                <li><b>(i) Maximum force: Figure A</b> — because the proton beam (current) is at right angles (<span class="math-eq">90°</span>) to the magnetic field.<br>
+                <b>(ii) Minimum/Zero force: Figure B</b> — because the proton beam moves parallel (<span class="math-eq">0°</span>) to the magnetic field lines.</li>
+              </ol>`
+          },
+          {
+            num: 17, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Kicking Wire / Rod AB Experiment', tags: ['Application', 'Analytical'],
+            question: 'In NCERT Activity 12.7, a small aluminium rod AB is suspended horizontally between the poles of a strong horseshoe magnet and connected to a battery.<br>(a) How is the displacement of rod AB affected if: (i) current in the rod is increased, (ii) a stronger horseshoe magnet is used, and (iii) length of the rod AB is increased? (1.5M)<br>(b) What happens if BOTH the direction of current AND the poles of the magnet are reversed simultaneously? (1.5M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>The magnetic force (<span class="math-eq">F ∝ B·I·l</span>) and hence the displacement of rod AB <b>increases in all three cases</b> (i), (ii), and (iii).</li>
+                <li>Reversing the current reverses the force direction once; reversing the magnetic poles reverses it a second time. Therefore, the direction of displacement remains <b>completely unchanged</b>.</li>
+              </ol>`
+          },
+          {
+            num: 18, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Domestic Wire Colour Coding', tags: ['Conceptual'],
+            question: 'In Indian domestic electric supply (220 V, 50 Hz):<br>(a) Name the three wires used and state their standard insulation colours.<br>(b) What is the potential difference between the live wire and the neutral wire?<br>(c) Why are domestic circuits divided into two separate <b>5 A</b> and <b>15 A</b> lines?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>Live wire:</b> Red insulation; <b>Neutral wire:</b> Black insulation; <b>Earth wire:</b> Green insulation.</li>
+                <li>Potential difference between live and neutral wire is <b>220 V</b>.</li>
+                <li>Low-power appliances (bulbs, fans) draw small currents and are safely served by a <b>5 A</b> circuit, while high-power appliances (geysers, air coolers, ovens) draw large currents requiring thicker wires and a <b>15 A</b> circuit to prevent overheating/overloading.</li>
+              </ol>`
+          },
+          {
+            num: 19, type: '3M', marks: 3, difficulty: 'HOTS', topic: 'Proton Moving in Magnetic Field', tags: ['Analytical'],
+            question: 'A proton enters a uniform magnetic field at right angles to the field lines.<br>(a) Which of the following properties of the proton change: <i>mass, speed, velocity, momentum</i>? Explain why.<br>(b) How would the deflection differ if an <b>electron</b> entered with the same velocity instead of a proton?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>Velocity and Momentum change</b>, while mass and speed remain constant. Because the magnetic force always acts perpendicular to the velocity, it continuously changes the <b>direction</b> of motion without changing speed. Since velocity and momentum (<span class="math-eq">p = mv</span>) are vector quantities, both change.</li>
+                <li>An electron has opposite (negative) charge, so conventional current is opposite. Thus, the electron will deflect in the <b>exact opposite direction</b> to the proton.</li>
+              </ol>`
+          },
+          {
+            num: 20, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Oersted’s Experiment & Deflection', tags: ['Application'],
+            question: 'A straight thick copper wire is placed parallel to and directly over a magnetic compass needle. When current flows from <b>North to South</b>, the north pole of the needle deflects towards the <b>East</b>.<br>(a) What happens to the deflection if the battery terminals are reversed?<br>(b) What happens if the rheostat resistance is decreased?<br>(c) What does this experiment prove?',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>Reversing battery terminals reverses current (South to North), so the north pole of the compass needle deflects in the opposite direction — towards the <b>West</b>.</li>
+                <li>Decreasing rheostat resistance increases current <span class="math-eq">I</span>, strengthening the magnetic field and causing a <b>larger angle of deflection</b>.</li>
+                <li>It proves Oersted’s discovery that an electric current produces a <b>magnetic field</b> around a conductor, linking electricity and magnetism.</li>
+              </ol>`
+          },
+          {
+            num: 21, type: '3M', marks: 3, difficulty: 'Moderate', topic: 'Causes & Prevention of Overloading', tags: ['Application'],
+            question: 'State <b>three</b> distinct causes of overloading in domestic electric circuits. Suggest two practical precautions households should follow to prevent overloading.',
+            solution: `
+              <p><b>Three causes of overloading:</b> (1) Direct contact between live and neutral wires (short-circuiting due to damaged insulation or faulty appliance), (2) Accidental hike in supply voltage, and (3) Connecting too many high-power appliances to a single socket.</p>
+              <p class="mt-1.5"><b>Precautions:</b> (i) Do not plug multiple heavy appliances into one socket; (ii) Use properly rated fuses/MCBs and replace damaged wires promptly.</p>`
+          },
+
+          // --- 1 CASE-BASED QUESTION (4 MARKS) ---
+          {
+            num: 22, type: 'Case', marks: 4, difficulty: 'HOTS', topic: 'Case Study: Domestic Safety & Earthing', tags: ['Case-Based', 'Numerical'],
+            question: '<b>Read the passage and answer the following questions:</b><br>During the monsoon, a fault inside an old metallic-body electric toaster caused its live wire to touch the outer metal casing. Fortunately, the house was wired with a 3-pin socket connected to an earth wire, and the branch had a <b>10 A fuse</b>. The moment the toaster was switched on, the fuse melted cleanly, preventing anyone from getting electrocuted.<br>(a) Explain step-by-step how the earth wire and fuse worked together to save the user from a severe shock. (2M)<br>(b) Why must an electric switch and a fuse always be connected in series with the <b>live wire</b> and never the neutral wire? (1M)<br>(c) If a <b>1.5 kW</b> geyser and a <b>2 kW</b> air cooler are switched on simultaneously in the same <b>220 V, 15 A</b> circuit, will the 15 A fuse survive? Justify mathematically. (1M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>When the live wire touched the metal casing, the green earth wire provided a <b>very low-resistance path</b> directly to the ground, keeping the casing at 0 V. Simultaneously, this low-resistance path drew a huge surge of current, causing Joule heating that melted the 10 A fuse and isolated the faulty toaster.</li>
+                <li>If a switch or fuse were on the neutral wire, the appliance would remain connected to the high-potential (220 V) live wire even when turned OFF or after the fuse blew, creating a fatal shock hazard.</li>
+                <li>Total power <span class="math-eq">P = 1500 + 2000 = 3500 W</span>.<br>
+                Total current <span class="math-eq">I = 3500 / 220 ≈ 15.91 A</span>.<br>
+                Since <span class="math-eq">15.91 A &gt; 15 A</span>, the <b>15 A fuse will blow</b>.</li>
+              </ol>`
+          },
+
+          // --- 3 FIVE-MARK QUESTIONS ---
+          {
+            num: 23, type: '5M', marks: 5, difficulty: 'HOTS', topic: 'Solenoid & Electromagnet Analysis', tags: ['Conceptual', 'Analytical'],
+            question: '(a) What is a solenoid? How does the magnetic field pattern of a current-carrying solenoid compare with that of a bar magnet? (2M)<br>(b) How can you determine the North and South poles of a current-carrying solenoid using a bar magnet with known poles? (1.5M)<br>(c) Explain how a strong electromagnet is constructed from a solenoid and list two industrial/medical applications of magnetism. (1.5M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li>A <b>solenoid</b> is a coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder. Its external magnetic field pattern is identical to that of a bar magnet (one end acts as North pole, the other as South pole), while inside the solenoid the field lines are parallel and straight (uniform field).</li>
+                <li>Bring the North pole of the known bar magnet near one end of the suspended/fixed solenoid. If it is <b>repelled</b>, that end is the <b>North pole</b> of the solenoid (repulsion is the sure test); if attracted, it is the South pole.</li>
+                <li>Inserting a <b>soft iron core</b> inside a current-carrying solenoid magnetises it strongly, forming an <b>electromagnet</b>. Applications: (i) Lifting heavy scrap iron in cranes / electric bells, (ii) <b>MRI (Magnetic Resonance Imaging)</b> in medical diagnosis.</li>
+              </ol>`
+          },
+          {
+            num: 24, type: '5M', marks: 5, difficulty: 'HOTS', topic: 'Conductor Shapes & Field Patterns', tags: ['Analytical', 'Conceptual'],
+            question: 'Compare the magnetic field patterns produced by:<br>(a) a long straight current-carrying conductor,<br>(b) a current-carrying circular loop, and<br>(c) a long current-carrying solenoid.<br>For each case, clearly state: (i) the shape of the field lines, (ii) the factors on which field strength depends, and (iii) the rule used to find field direction.',
+            solution: `
+              <div class="space-y-2">
+                <div><b>(a) Straight Conductor:</b> (i) Concentric circles centred on the wire in planes perpendicular to it. (ii) Directly proportional to current <span class="math-eq">I</span>, inversely proportional to distance <span class="math-eq">r</span>. (iii) Right-Hand Thumb Rule.</div>
+                <div><b>(b) Circular Loop:</b> (i) Concentric circles near every point of the wire that grow larger and appear as straight lines at the centre of the loop. (ii) Directly proportional to current <span class="math-eq">I</span> and number of turns <span class="math-eq">n</span>, inversely proportional to radius. (iii) Right-Hand Thumb Rule.</div>
+                <div><b>(c) Solenoid:</b> (i) Closed loops like a bar magnet outside; parallel, equidistant straight lines (uniform field) inside. (ii) Directly proportional to current <span class="math-eq">I</span>, turns per unit length, and nature of core (soft iron boosts strength). (iii) Right-Hand Thumb Rule / Clock-face rule.</div>
+              </div>`
+          },
+          {
+            num: 25, type: '5M', marks: 5, difficulty: 'Moderate', topic: 'Domestic Electric Circuit Schematic', tags: ['Application', 'Conceptual'],
+            question: '(a) Trace the path of domestic electric power from the overhead poles/underground cables to a room socket, naming all key components in sequence (fuse, meter, distribution box). (2M)<br>(b) Differentiate between <b>overloading</b> and <b>short-circuiting</b>. (1.5M)<br>(c) Why is Alternating Current (AC, 50 Hz) used for domestic power distribution, and what does "50 Hz" imply about the direction of current? (1.5M)',
+            solution: `
+              <ol class="list-decimal ml-5 space-y-1.5">
+                <li><b>Sequence:</b> Main Supply (Live + Neutral) → <b>Electricity Board’s Main Fuse</b> → <b>Electricity Meter</b> → <b>Distribution Box</b> (containing Main Switch and individual circuit fuses for 5 A &amp; 15 A lines) → <b>Parallel Room Sockets</b> (connected with Live, Neutral, and green Earth wire).</li>
+                <li><b>Overloading:</b> Occurs when total current drawn exceeds the safe circuit rating (e.g., too many appliances in one socket or voltage surge). <b>Short-circuiting:</b> A specific fault where live and neutral wires touch directly, causing resistance to plummet and current to spike abruptly.</li>
+                <li>AC can be transmitted over long distances with minimal energy loss. A frequency of <b>50 Hz</b> means the AC completes 50 cycles per second, reversing its direction <b>100 times every second</b> (every 1/100 s).</li>
+              </ol>`
+          }
+        ]
+      }
+    ];
+
+    /*************************************************************************
+     * 3. APPLICATION STATE & RENDERING ENGINE
+     *************************************************************************/
+    const state = {
+      activeChapterId: 'light',
+      difficulty: 'All',
+      type: 'All',
+      search: '',
+      revealedSolutions: new Set(),
+      selectedOptions: {} // { 'light-1': 2 }
+    };
+
+    const DIFFICULTIES = ['All', 'Easy', 'Moderate', 'HOTS'];
+    const TYPES = [
+      { key: 'All', label: 'All (25)' },
+      { key: 'MCQ', label: 'MCQ (6)' },
+      { key: 'A-R', label: 'Assertion–Reason (3)' },
+      { key: '2M', label: '2 Marks (6)' },
+      { key: '3M', label: '3 Marks (6)' },
+      { key: 'Case', label: 'Case-Based (1)' },
+      { key: '5M', label: '5 Marks (3)' }
+    ];
+
+    const ACCENT_STYLES = {
+      amber: {
+        tabActive: 'bg-gradient-to-r from-amber-500 to-orange-600 text-white shadow-md border-transparent',
+        ring: 'border-amber-200 dark:border-amber-900/60',
+        pill: 'bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300',
+        btn: 'bg-amber-600 hover:bg-amber-700 text-white',
+      },
+      violet: {
+        tabActive: 'bg-gradient-to-r from-violet-600 to-purple-600 text-white shadow-md border-transparent',
+        ring: 'border-violet-200 dark:border-violet-900/60',
+        pill: 'bg-violet-100 text-violet-800 dark:bg-violet-950/70 dark:text-violet-300',
+        btn: 'bg-violet-600 hover:bg-violet-700 text-white',
+      },
+      cyan: {
+        tabActive: 'bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow-md border-transparent',
+        ring: 'border-cyan-200 dark:border-cyan-900/60',
+        pill: 'bg-cyan-100 text-cyan-800 dark:bg-cyan-950/70 dark:text-cyan-300',
+        btn: 'bg-cyan-600 hover:bg-cyan-700 text-white',
+      },
+      emerald: {
+        tabActive: 'bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md border-transparent',
+        ring: 'border-emerald-200 dark:border-emerald-900/60',
+        pill: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300',
+        btn: 'bg-emerald-600 hover:bg-emerald-700 text-white',
+      }
+    };
+
+    function getActiveChapter() {
+      return CHAPTERS.find(c => c.id === state.activeChapterId) || CHAPTERS[0];
+    }
+
+    function getFilteredQuestions(chapter) {
+      return chapter.questions.filter(q => {
+        if (state.difficulty !== 'All' && q.difficulty !== state.difficulty) return false;
+        if (state.type !== 'All' && q.type !== state.type) return false;
+        if (state.search.trim() !== '') {
+          const term = state.search.toLowerCase();
+          const haystack = `${q.topic} ${q.question} ${q.tags.join(' ')}`.toLowerCase();
+          if (!haystack.includes(term)) return false;
+        }
+        return true;
+      });
+    }
+
+    /* Render Chapter Tabs */
+    function renderTabs() {
+      const container = document.getElementById('chapterTabs');
+      container.innerHTML = CHAPTERS.map(ch => {
+        const isActive = ch.id === state.activeChapterId;
+        const style = ACCENT_STYLES[ch.accent];
+        return `
+          <button type="button" role="tab" aria-selected="${isActive}" data-chapter="${ch.id}"
+            class="chapter-tab flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap border transition-all cursor-pointer shrink-0 ${
+              isActive
+                ? style.tabActive
+                : 'bg-slate-50 hover:bg-slate-100 dark:bg-slate-800/70 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700'
+            }">
+            <span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold uppercase ${
+              isActive ? 'bg-white/20 text-white' : 'bg-slate-200/80 dark:bg-slate-700 text-slate-600 dark:text-slate-300'
+            }">${ch.ncertNum}</span>
+            <span>${ch.shortTitle}</span>
+            <span class="text-[11px] opacity-80">(25)</span>
+          </button>
+        `;
+      }).join('');
+
+      container.querySelectorAll('.chapter-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeChapterId = btn.dataset.chapter;
+          state.difficulty = 'All';
+          state.type = 'All';
+          state.search = '';
+          document.getElementById('searchInput').value = '';
+          renderAll();
+        });
+      });
+    }
+
+    /* Render Active Chapter Header */
+    function renderChapterHeader() {
+      const ch = getActiveChapter();
+      const style = ACCENT_STYLES[ch.accent];
+      const header = document.getElementById('chapterHeaderCard');
+
+      header.className = `rounded-2xl p-5 sm:p-6 mb-6 border transition-all shadow-soft bg-white dark:bg-slate-900 ${style.ring}`;
+      header.innerHTML = `
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2 mb-1.5">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${style.pill}">${ch.ncertNum} • NCERT Class 10</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">25 Questions • 58 Total Marks</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">${ch.title}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1 max-w-3xl leading-relaxed">${ch.description}</p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0 text-xs font-semibold">
+            <div class="px-3 py-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/50 text-center">
+              <div class="text-base font-extrabold">3</div>
+              <div class="text-[10px] uppercase">Easy</div>
+            </div>
+            <div class="px-3 py-2 rounded-xl bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-800/50 text-center">
+              <div class="text-base font-extrabold">10</div>
+              <div class="text-[10px] uppercase">Moderate</div>
+            </div>
+            <div class="px-3 py-2 rounded-xl bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-800/50 text-center">
+              <div class="text-base font-extrabold">12</div>
+              <div class="text-[10px] uppercase">HOTS</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* Render Filter Pills */
+    function renderFilters() {
+      const diffEl = document.getElementById('difficultyFilters');
+      diffEl.innerHTML = DIFFICULTIES.map(d => {
+        const active = state.difficulty === d;
+        return `
+          <button type="button" data-diff="${d}"
+            class="px-3 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
+              active
+                ? 'bg-indigo-600 text-white shadow-sm'
+                : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300'
+            }">${d}</button>`;
+      }).join('');
+
+      diffEl.querySelectorAll('button').forEach(b => {
+        b.addEventListener('click', () => {
+          state.difficulty = b.dataset.diff;
+          renderFilters();
+          renderQuestions();
+        });
+      });
+
+      const typeEl = document.getElementById('typeFilters');
+      typeEl.innerHTML = TYPES.map(t => {
+        const active = state.type === t.key;
+        return `
+          <button type="button" data-type="${t.key}"
+            class="px-3 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
+              active
+                ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-sm'
+                : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300'
+            }">${t.label}</button>`;
+      }).join('');
+
+      typeEl.querySelectorAll('button').forEach(b => {
+        b.addEventListener('click', () => {
+          state.type = b.dataset.type;
+          renderFilters();
+          renderQuestions();
+        });
+      });
+    }
+
+    /* Difficulty Badge Helper */
+    function getDiffBadge(diff) {
+      if (diff === 'Easy') return 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800/60';
+      if (diff === 'Moderate') return 'bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300 border-amber-200 dark:border-amber-800/60';
+      return 'bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300 border-rose-200 dark:border-rose-800/60';
+    }
+
+    /* Render Questions List */
+    function renderQuestions() {
+      const ch = getActiveChapter();
+      const filtered = getFilteredQuestions(ch);
+      const container = document.getElementById('questionsContainer');
+      const emptyState = document.getElementById('emptyState');
+      const countEl = document.getElementById('resultCount');
+
+      countEl.textContent = `Showing ${filtered.length} of ${ch.questions.length}`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+      emptyState.classList.add('hidden');
+
+      const style = ACCENT_STYLES[ch.accent];
+      const optionLetters = ['A', 'B', 'C', 'D'];
+
+      container.innerHTML = filtered.map(q => {
+        const qKey = `${ch.id}-${q.num}`;
+        const isOpen = state.revealedSolutions.has(qKey);
+        const chosen = state.selectedOptions[qKey];
+
+        const svgBlock = q.svg && SVG_DIAGRAMS[q.svg]
+          ? `<div class="my-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/70 overflow-x-auto">${SVG_DIAGRAMS[q.svg]}</div>`
+          : '';
+
+        let optionsHtml = '';
+        if (q.options) {
+          optionsHtml = `
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4">
+              ${q.options.map((opt, idx) => {
+                let optClass = 'bg-slate-50 hover:bg-slate-100 dark:bg-slate-800/60 dark:hover:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200';
+                let badgeClass = 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600';
+                let feedbackIcon = '';
+
+                if (chosen !== undefined) {
+                  if (idx === q.correct) {
+                    optClass = 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-400 dark:border-emerald-600 text-emerald-900 dark:text-emerald-200';
+                    badgeClass = 'bg-emerald-600 text-white border-emerald-600';
+                    feedbackIcon = '<span class="ml-auto text-emerald-600 dark:text-emerald-400 font-bold text-xs">✓ Correct</span>';
+                  } else if (idx === chosen && idx !== q.correct) {
+                    optClass = 'bg-rose-50 dark:bg-rose-950/50 border-rose-400 dark:border-rose-600 text-rose-900 dark:text-rose-200';
+                    badgeClass = 'bg-rose-600 text-white border-rose-600';
+                    feedbackIcon = '<span class="ml-auto text-rose-600 dark:text-rose-400 font-bold text-xs">✕ Try Again</span>';
+                  }
+                }
+
+                return `
+                  <button type="button" data-qkey="${qKey}" data-opt="${idx}"
+                    class="mcq-option flex items-center gap-3 p-3 rounded-xl border text-left text-sm transition cursor-pointer ${optClass}">
+                    <span class="w-6 h-6 rounded-lg border text-xs font-extrabold flex items-center justify-center shrink-0 ${badgeClass}">
+                      ${optionLetters[idx]}
+                    </span>
+                    <span class="leading-snug">${opt}</span>
+                    ${feedbackIcon}
+                  </button>`;
+              }).join('')}
+            </div>`;
+        }
+
+        return `
+          <article class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-soft hover:shadow-md transition-all overflow-hidden">
+            <div class="p-5 sm:p-6">
+              <!-- Top Metadata Row -->
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center justify-center px-2.5 py-1 rounded-lg text-xs font-extrabold ${style.pill}">
+                    Q${q.num}
+                  </span>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${getDiffBadge(q.difficulty)}">
+                    ${q.difficulty}
+                  </span>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                    ${q.type} • ${q.marks} ${q.marks === 1 ? 'Mark' : 'Marks'}
+                  </span>
+                  <span class="hidden sm:inline-block text-xs font-medium text-slate-500 dark:text-slate-400">
+                    • ${q.topic}
+                  </span>
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  ${q.tags.map(tag => `
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-semibold uppercase tracking-wide bg-slate-100 dark:bg-slate-800/90 text-slate-500 dark:text-slate-400">
+                      ${tag}
+                    </span>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Question Body -->
+              <div class="text-sm sm:text-[15px] leading-relaxed text-slate-800 dark:text-slate-100">
+                ${q.question}
+              </div>
+
+              <!-- Optional Inline SVG Diagram / Graph -->
+              ${svgBlock}
+
+              <!-- Optional Interactive MCQ / A-R Options -->
+              ${optionsHtml}
+
+              <!-- Action Row: Show Solution Button -->
+              <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
+                <span class="text-xs text-slate-400 sm:hidden truncate">${q.topic}</span>
+                <button type="button" data-sol-key="${qKey}"
+                  class="toggle-solution-btn ml-auto inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm cursor-pointer ${
+                    isOpen
+                      ? 'bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200'
+                      : style.btn
+                  }">
+                  <svg class="w-4 h-4 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                  </svg>
+                  <span>${isOpen ? 'Hide Solution' : 'Show Solution'}</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Collapsible Detailed Step-by-Step Solution Panel -->
+            <div class="solution-panel ${isOpen ? 'block' : 'hidden'} px-5 sm:px-6 py-4 bg-gradient-to-br from-emerald-50/80 via-slate-50 to-indigo-50/50 dark:from-slate-800/90 dark:via-slate-900 dark:to-indigo-950/30 border-t border-emerald-200/70 dark:border-slate-700/80">
+              <div class="flex items-center gap-2 mb-2 text-emerald-700 dark:text-emerald-400">
+                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <span class="text-xs font-extrabold uppercase tracking-wider">Step-by-Step Solution</span>
+              </div>
+              <div class="text-sm leading-relaxed text-slate-700 dark:text-slate-200">
+                ${q.solution}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      /* Attach Solution Toggle Handlers */
+      container.querySelectorAll('.toggle-solution-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.solKey;
+          if (state.revealedSolutions.has(key)) {
+            state.revealedSolutions.delete(key);
+          } else {
+            state.revealedSolutions.add(key);
+          }
+          renderQuestions();
+          updateBulkButtonLabel();
+        });
+      });
+
+      /* Attach Interactive MCQ Self-Check Handlers */
+      container.querySelectorAll('.mcq-option').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.qkey;
+          const optIdx = Number(btn.dataset.opt);
+          state.selectedOptions[key] = optIdx;
+          renderQuestions();
+        });
+      });
+
+      updateBulkButtonLabel();
+    }
+
+    function updateBulkButtonLabel() {
+      const ch = getActiveChapter();
+      const filtered = getFilteredQuestions(ch);
+      const allOpen = filtered.length > 0 && filtered.every(q => state.revealedSolutions.has(`${ch.id}-${q.num}`));
+      document.getElementById('toggleAllSolutionsBtn').textContent = allOpen ? 'Hide All Solutions' : 'Reveal All Solutions';
+    }
+
+    function renderAll() {
+      renderTabs();
+      renderChapterHeader();
+      renderFilters();
+      renderQuestions();
+    }
+
+    /*************************************************************************
+     * 4. THEME TOGGLE, SEARCH, BULK ACTIONS & SCROLL-TO-TOP
+     *************************************************************************/
+    function initTheme() {
+      const html = document.documentElement;
+      const saved = localStorage.getItem('physics_qb_theme');
+      if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        html.classList.add('dark');
+      }
+      document.getElementById('themeToggle').addEventListener('click', () => {
+        html.classList.toggle('dark');
+        localStorage.setItem('physics_qb_theme', html.classList.contains('dark') ? 'dark' : 'light');
+      });
+    }
+
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      state.search = e.target.value;
+      renderQuestions();
+    });
+
+    document.getElementById('toggleAllSolutionsBtn').addEventListener('click', () => {
+      const ch = getActiveChapter();
+      const filtered = getFilteredQuestions(ch);
+      const allOpen = filtered.every(q => state.revealedSolutions.has(`${ch.id}-${q.num}`));
+      filtered.forEach(q => {
+        const key = `${ch.id}-${q.num}`;
+        if (allOpen) state.revealedSolutions.delete(key);
+        else state.revealedSolutions.add(key);
+      });
+      renderQuestions();
+    });
+
+    document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+      state.difficulty = 'All';
+      state.type = 'All';
+      state.search = '';
+      document.getElementById('searchInput').value = '';
+      renderFilters();
+      renderQuestions();
+    });
+
+    const scrollTopBtn = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) scrollTopBtn.classList.remove('hidden');
+      else scrollTopBtn.classList.add('hidden');
+    });
+    scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    /* Initialize Application */
+    window.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      renderAll();
+    });
+  </script>
+</body>
+</html>
